@@ -1,0 +1,15 @@
+ver_id,title,method,result_status,data_class
+SIM-VER-001,Dimensional inspection of the assembly,INSPECTION,NOT_PERFORMED,SIMULATED
+SIM-VER-002,Shield automatic engagement test,TEST,NOT_PERFORMED,SIMULATED
+SIM-VER-003,Shield lock and pull-through resistance test,TEST,NOT_PERFORMED,SIMULATED
+SIM-VER-004,Worst-case tolerance analysis of the shield-to-needle interface,ANALYSIS,NOT_PERFORMED,SIMULATED
+SIM-VER-005,Fluid path leak test,TEST,NOT_PERFORMED,SIMULATED
+SIM-VER-006,Catheter-to-hub tensile test,TEST,NOT_PERFORMED,SIMULATED
+SIM-VER-007,Luer connector conformity assessment,TEST,NOT_PERFORMED,SIMULATED
+SIM-VER-008,Kink and tip characterisation,TEST,NOT_PERFORMED,SIMULATED
+SIM-VER-009,Biological evaluation plan and report,ANALYSIS,NOT_PERFORMED,SIMULATED
+SIM-VER-010,Package integrity and ageing study,TEST,NOT_PERFORMED,SIMULATED
+SIM-VER-011,Sterilisation validation and residual analysis,TEST,NOT_PERFORMED,SIMULATED
+SIM-VER-012,Blood containment bench check,TEST,NOT_PERFORMED,SIMULATED
+SIM-VER-013,Label and IFU content review,INSPECTION,NOT_PERFORMED,SIMULATED
+SIM-VER-014,Securement bench assessment,DEMONSTRATION,NOT_PERFORMED,SIMULATED

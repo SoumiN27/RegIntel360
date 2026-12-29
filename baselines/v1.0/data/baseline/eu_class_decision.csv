@@ -1,0 +1,10 @@
+step,question,finding_for_ri360_pivc,result,source,linked_claims
+1,How long is it used?,Over 60 minutes and under 30 days,Short-term,"MDR Annex VIII, 1.2",EU-01
+2,Is it surgically invasive?,"Penetrates skin and vein, not a body orifice",Yes; Rule 7 applies,"MDR Annex VIII, 2.2(b)",EU-02; EU-03
+3,"Does it contact the heart, central circulation or CNS?",Peripheral veins are outside the closed list; central use is excluded,Class III exceptions do not apply,"MDR Annex VIII, 2.6; Rule 7",EU-04; EU-08
+4,"Does it supply radiation, have a biological effect, get absorbed or change chemically?","No, by design assumption",Exceptions do not apply,Rule 7,EU-03
+5,Is it 'intended to administer medicines'?,It channels fluid from a separate source and does not store it or control volume or rate,Class IIb exception does not apply,"MDCG 2021-24 Rev.1, p. 38, Note 1",EU-07
+6,Does the guidance name the device type?,Infusion cannulae appear in the Class IIa row,Supports Class IIa,"MDCG 2021-24 Rev.1, p. 37",EU-06
+7,Conclusion,Class IIa under Rule 7,"RESOLVED, with the uncertainty below",Steps 1-6,
+8,Residual uncertainty,"MDCG guidance is not legally binding, and it names 'infusion cannulae' rather than 'peripheral IV catheter'. A real manufacturer would agree the class with its notified body",Document in the app,"MDCG 2021-24 Rev.1, cover page",EU-06; EU-07
+9,What would change the class?,Central placement leads to Class III. Storing medicine or controlling its delivery leads to Class IIb,Use as interview what-if cases,Rule 7,EU-03; EU-07; EU-08

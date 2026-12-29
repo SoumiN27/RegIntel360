@@ -1,0 +1,363 @@
+table_name,column_name,type,key,foreign_key,required,validation,description
+evidence_claim,claim_id,TEXT,PK,,Yes,TRIM(claim_id)<>'',"Phase 2 column; data unchanged, check added in v1.1"
+evidence_claim,jurisdiction,TEXT,,,No,,"Phase 2 column, unchanged"
+evidence_claim,topic,TEXT,,,No,,"Phase 2 column, unchanged"
+evidence_claim,regulatory_claim,TEXT,,,No,,"Phase 2 column, unchanged"
+evidence_claim,exact_section_or_page,TEXT,,,No,,"Phase 2 column, unchanged"
+evidence_claim,source_title,TEXT,,,No,,"Phase 2 column, unchanged"
+evidence_claim,official_source_url,TEXT,,,No,,"Phase 2 column, unchanged"
+evidence_claim,document_version,TEXT,,,No,,"Phase 2 column, unchanged"
+evidence_claim,date_checked,TEXT,,,No,,"Phase 2 column, unchanged"
+evidence_claim,legal_status,TEXT,,,No,,"Phase 2 column, unchanged"
+evidence_claim,verification_status,TEXT,,,Yes,"verification_status IN ('VERIFIED_DIRECT','VERIFIED_EXTRACT','SECONDARY_ONLY','UNVERIFIED')","Phase 2 column, unchanged"
+evidence_claim,notes,TEXT,,,No,,"Phase 2 column, unchanged"
+evidence_claim,data_class,TEXT,,,Yes,data_class='PUBLIC_EVIDENCE',"Phase 2 column, unchanged"
+evidence_claim,confirmed_by_me,TEXT,,,Yes,"confirmed_by_me IN ('No','Yes')","Phase 2 column; data unchanged, check added in v1.1"
+device_profile,field_id,TEXT,PK,,Yes,TRIM(field_id)<>'',"Phase 2 column; data unchanged, check added in v1.1"
+device_profile,field,TEXT,,,No,,"Phase 2 column, unchanged"
+device_profile,frozen_value,TEXT,,,No,,"Phase 2 column, unchanged"
+device_profile,basis_or_rationale,TEXT,,,No,,"Phase 2 column, unchanged"
+device_profile,linked_claims,TEXT,,,No,,"Phase 2 column, unchanged"
+device_profile,status,TEXT,,,No,,"Phase 2 column, unchanged"
+class_pathway,row_id,TEXT,PK,,Yes,TRIM(row_id)<>'',"Phase 2 column; data unchanged, check added in v1.1"
+class_pathway,aspect,TEXT,,,No,,"Phase 2 column, unchanged"
+class_pathway,us_fda,TEXT,,,No,,"Phase 2 column, unchanged"
+class_pathway,eu_mdr,TEXT,,,No,,"Phase 2 column, unchanged"
+class_pathway,india_cdsco,TEXT,,,No,,"Phase 2 column, unchanged"
+class_pathway,requirement_type,TEXT,,,No,,"Phase 2 column, unchanged"
+class_pathway,linked_claims,TEXT,,,No,,"Phase 2 column, unchanged"
+class_pathway,status,TEXT,,,No,,"Phase 2 column, unchanged"
+eu_class_decision,step,INTEGER,PK,,Yes,,"Phase 2 column, unchanged"
+eu_class_decision,question,TEXT,,,No,,"Phase 2 column, unchanged"
+eu_class_decision,finding_for_ri360_pivc,TEXT,,,No,,"Phase 2 column, unchanged"
+eu_class_decision,result,TEXT,,,No,,"Phase 2 column, unchanged"
+eu_class_decision,source,TEXT,,,No,,"Phase 2 column, unchanged"
+eu_class_decision,linked_claims,TEXT,,,No,,"Phase 2 column, unchanged"
+qms_process,process_id,TEXT,PK,,Yes,TRIM(process_id)<>'',"Phase 2 column; data unchanged, check added in v1.1"
+qms_process,process,TEXT,,,No,,"Phase 2 column, unchanged"
+qms_process,iso_13485_2016_clause,TEXT,,,No,,"Phase 2 column, unchanged"
+qms_process,us_qmsr_or_cfr,TEXT,,,No,,"Phase 2 column, unchanged"
+qms_process,india_fifth_schedule,TEXT,,,No,,"Phase 2 column, unchanged"
+qms_process,eu_mdr,TEXT,,,No,,"Phase 2 column, unchanged"
+qms_process,app_module,TEXT,,,No,,"Phase 2 column, unchanged"
+qms_process,clause_check,TEXT,,,No,,"Phase 2 column, unchanged"
+qms_process,priority,TEXT,,,No,,"Phase 2 column, unchanged"
+standard,std_id,TEXT,PK,,Yes,TRIM(std_id)<>'',"Phase 2 column; data unchanged, check added in v1.1"
+standard,standard,TEXT,,,No,,"Phase 2 column, unchanged"
+standard,subject_in_own_words,TEXT,,,No,,"Phase 2 column, unchanged"
+standard,us_status,TEXT,,,No,,"Phase 2 column, unchanged"
+standard,eu_status,TEXT,,,No,,"Phase 2 column, unchanged"
+standard,applicability_to_ri360_pivc,TEXT,,,No,,"Phase 2 column, unchanged"
+standard,rationale,TEXT,,,No,,"Phase 2 column, unchanged"
+standard,open_check,TEXT,,,No,,"Phase 2 column, unchanged"
+readiness_item,item_id,TEXT,PK,,Yes,TRIM(item_id)<>'',"Phase 2 column; data unchanged, check added in v1.1"
+readiness_item,jurisdiction,TEXT,,,No,,"Phase 2 column, unchanged"
+readiness_item,item,TEXT,,,No,,"Phase 2 column, unchanged"
+readiness_item,basis,TEXT,,,No,,"Phase 2 column, unchanged"
+readiness_item,type,TEXT,,,No,,"Phase 2 column, unchanged"
+readiness_item,evidence_needed,TEXT,,,No,,"Phase 2 column, unchanged"
+readiness_item,simulated_status,TEXT,,,Yes,"simulated_status IN ('NOT STARTED','NOT PERFORMED','SIMULATED DRAFT PLANNED')","Phase 2 column; data unchanged, check added in v1.1"
+readiness_item,linked_claims,TEXT,,,No,,"Phase 2 column, unchanged"
+issue,issue_id,TEXT,PK,,Yes,TRIM(issue_id)<>'',"Phase 2 column; data unchanged, check added in v1.1"
+issue,type,TEXT,,,No,,"Phase 2 column, unchanged"
+issue,issue,TEXT,,,No,,"Phase 2 column, unchanged"
+issue,effect,TEXT,,,No,,"Phase 2 column, unchanged"
+issue,action,TEXT,,,No,,"Phase 2 column, unchanged"
+issue,status,TEXT,,,No,,"Phase 2 column, unchanged"
+openfda_by_year,year,INTEGER,PK,,Yes,,"Phase 2 column, unchanged"
+openfda_by_year,total_reports,INTEGER,,,No,,"Phase 2 column, unchanged"
+openfda_by_year,malfunction,INTEGER,,,No,,"Phase 2 column, unchanged"
+openfda_by_year,injury,INTEGER,,,No,,"Phase 2 column, unchanged"
+openfda_by_year,death,INTEGER,,,No,,"Phase 2 column, unchanged"
+openfda_by_year,other_or_blank,INTEGER,,,No,,"Phase 2 column, unchanged"
+openfda_by_year,retraction_problem,INTEGER,,,No,,"Phase 2 column, unchanged"
+openfda_by_year,activation_problem,INTEGER,,,No,,"Phase 2 column, unchanged"
+openfda_by_year,date_retrieved,TEXT,,,No,,"Phase 2 column, unchanged"
+openfda_by_year,source_last_updated,TEXT,,,No,,"Phase 2 column, unchanged"
+openfda_by_year,data_class,TEXT,,,Yes,data_class='PUBLIC_EVIDENCE',"Phase 2 column; data unchanged, check added in v1.1"
+openfda_problem,product_problem,TEXT,PK,,Yes,TRIM(product_problem)<>'',"Phase 2 column; data unchanged, check added in v1.1"
+openfda_problem,reports_2021_2025,INTEGER,,,No,,"Phase 2 column, unchanged"
+openfda_problem,date_retrieved,TEXT,,,No,,"Phase 2 column, unchanged"
+openfda_problem,source_last_updated,TEXT,,,No,,"Phase 2 column, unchanged"
+openfda_problem,data_class,TEXT,,,Yes,data_class='PUBLIC_EVIDENCE',"Phase 2 column; data unchanged, check added in v1.1"
+openfda_method,step,INTEGER,PK,,Yes,,"Phase 2 column, unchanged"
+openfda_method,topic,TEXT,,,No,,"Phase 2 column, unchanged"
+openfda_method,rule,TEXT,,,No,,"Phase 2 column, unchanged"
+openfda_method,reason_or_limit,TEXT,,,No,,"Phase 2 column, unchanged"
+data_provenance,data_class,TEXT,PK,,Yes,TRIM(data_class)<>'',"Phase 2 column; data unchanged, check added in v1.1"
+data_provenance,meaning,TEXT,,,No,,"Phase 2 column, unchanged"
+data_provenance,examples,TEXT,,,No,,"Phase 2 column, unchanged"
+data_provenance,id_prefix,TEXT,,,No,,"Phase 2 column, unchanged"
+data_provenance,colour_in_app,TEXT,,,No,,"Phase 2 column, unchanged"
+data_provenance,mandatory_label,TEXT,,,No,,"Phase 2 column, unchanged"
+data_provenance,rules,TEXT,,,No,,"Phase 2 column, unchanged"
+comparator,device,TEXT,PK,,Yes,TRIM(device)<>'',"Phase 2 column; data unchanged, check added in v1.1"
+comparator,jurisdiction,TEXT,PK,,Yes,TRIM(jurisdiction)<>'',"Phase 2 column; data unchanged, check added in v1.1"
+comparator,provisional_class,TEXT,,,No,,"Phase 2 column, unchanged"
+comparator,basis,TEXT,,,No,,"Phase 2 column, unchanged"
+comparator,source_url,TEXT,,,No,,"Phase 2 column, unchanged"
+comparator,status,TEXT,,,No,,"Phase 2 column, unchanged"
+comparator,open_point,TEXT,,,No,,"Phase 2 column, unchanged"
+verification_task,order,INTEGER,PK,,Yes,,"Phase 2 column, unchanged"
+verification_task,read_this,TEXT,,,No,,"Phase 2 column, unchanged"
+verification_task,where,TEXT,,,No,,"Phase 2 column, unchanged"
+verification_task,confirm_that,TEXT,,,No,,"Phase 2 column, unchanged"
+verification_task,minutes,INTEGER,,,No,,"Phase 2 column, unchanged"
+verification_task,blocks_next_phase,TEXT,,,No,,"Phase 2 column, unchanged"
+verification_task,done,TEXT,,,No,,"Phase 2 column, unchanged"
+verification_task,my_notes,TEXT,,,No,,"Phase 2 column, unchanged"
+severity_level,severity,INTEGER,PK,,Yes,severity BETWEEN 1 AND 5,1 to 5
+severity_level,name,TEXT,,,Yes,,Level name
+severity_level,criterion,TEXT,,,Yes,,Project-defined meaning
+severity_level,data_class,TEXT,,,Yes,data_class='PROJECT_ASSUMPTION',Always PROJECT_ASSUMPTION
+probability_level,probability,INTEGER,PK,,Yes,probability BETWEEN 1 AND 5,1 to 5
+probability_level,name,TEXT,,,Yes,,Level name
+probability_level,criterion,TEXT,,,Yes,,Project-defined range per device used
+probability_level,data_class,TEXT,,,Yes,data_class='PROJECT_ASSUMPTION',Always PROJECT_ASSUMPTION
+p2_level,p2_class,TEXT,PK,,Yes,TRIM(p2_class)<>'',"HIGH, MEDIUM or LOW"
+p2_level,shift,INTEGER,,,Yes,shift BETWEEN 0 AND 2,Levels subtracted from P1
+p2_level,meaning,TEXT,,,Yes,,Project-defined meaning
+p2_level,data_class,TEXT,,,Yes,data_class='PROJECT_ASSUMPTION',Always PROJECT_ASSUMPTION
+risk_matrix,severity,INTEGER,PK,severity_level.severity,Yes,,Severity
+risk_matrix,probability,INTEGER,PK,probability_level.probability,Yes,,Probability of harm
+risk_matrix,level,TEXT,,,Yes,"level IN ('ACCEPTABLE','REDUCE_FURTHER','UNACCEPTABLE')",Project-defined level
+risk_matrix,data_class,TEXT,,,Yes,data_class='PROJECT_ASSUMPTION',Always PROJECT_ASSUMPTION
+risk_scenario,risk_id,TEXT,PK,,Yes,risk_id LIKE 'SIM-%',SIM-RSK-nnn
+risk_scenario,title,TEXT,,,Yes,,Short name
+risk_scenario,hazard,TEXT,,,Yes,,Potential source of harm
+risk_scenario,use_condition,TEXT,,,Yes,"use_condition IN ('NORMAL_USE','FORESEEABLE_MISUSE','FAULT')","Normal use, foreseeable misuse or fault"
+risk_scenario,sequence_of_events,TEXT,,,Yes,,What happens
+risk_scenario,hazardous_situation,TEXT,,,Yes,,Exposure to the hazard
+risk_scenario,harm,TEXT,,,Yes,,Resulting injury
+risk_scenario,affected_person,TEXT,,,Yes,,Who is harmed
+risk_scenario,severity,INTEGER,,severity_level.severity,Yes,,S
+risk_scenario,p1_initial,INTEGER,,probability_level.probability,Yes,,Probability of the hazardous situation before controls
+risk_scenario,p2_class,TEXT,,p2_level.p2_class,Yes,,Chance the situation leads to harm
+risk_scenario,probability_initial,INTEGER,,probability_level.probability,Yes,,"max(1, P1 - shift)"
+risk_scenario,level_initial,TEXT,,,Yes,,Matrix lookup
+risk_scenario,priority,TEXT,,,Yes,"priority IN ('HIGH','MEDIUM','LOW')",Work priority rule R-04
+risk_scenario,p1_target,INTEGER,,,Yes,,"max(1, P1 - min(3, sum of credits))"
+risk_scenario,probability_target,INTEGER,,,Yes,,"max(1, target P1 - shift)"
+risk_scenario,level_target,TEXT,,,Yes,,Matrix lookup of the target
+risk_scenario,residual_status,TEXT,,,Yes,residual_status='TARGET_NOT_DEMONSTRATED',Nothing has been verified
+risk_scenario,benefit_risk_status,TEXT,,,Yes,,Needed if the target is not ACCEPTABLE
+risk_scenario,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+risk_control,control_id,TEXT,PK,,Yes,control_id LIKE 'SIM-%',SIM-CTL-nnn
+risk_control,description,TEXT,,,Yes,,Control
+risk_control,control_type,TEXT,,,Yes,"control_type IN ('INHERENT_DESIGN','PROTECTIVE_MEASURE','INFORMATION_FOR_SAFETY')",MDR Annex I Section 4 order (EU-23)
+risk_control,status,TEXT,,,Yes,status='PROPOSED',No control is implemented
+risk_control,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+user_need,un_id,TEXT,PK,,Yes,un_id LIKE 'SIM-%',SIM-UN-nnn
+user_need,need,TEXT,,,Yes,,Need
+user_need,profile_field_id,TEXT,,device_profile.field_id,Yes,,Source in the frozen profile
+user_need,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+design_input,di_id,TEXT,PK,,Yes,di_id LIKE 'SIM-%',SIM-DI-nnn
+design_input,requirement,TEXT,,,Yes,,Requirement
+design_input,std_id,TEXT,,standard.std_id,No,,Candidate standard; blank if none
+design_input,criterion_source,TEXT,,,Yes,,Where the limit will come from
+design_input,criterion_status,TEXT,,,Yes,criterion_status='TO_BE_DEFINED',No numerical limit is set
+design_input,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+design_output,do_id,TEXT,PK,,Yes,do_id LIKE 'SIM-%',SIM-DO-nnn
+design_output,title,TEXT,,,Yes,,Document
+design_output,status,TEXT,,,Yes,"status IN ('PLACEHOLDER','PROPOSED_BY_CAPA')",No document has been drafted
+design_output,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+verification_activity,ver_id,TEXT,PK,,Yes,ver_id LIKE 'SIM-%',SIM-VER-nnn
+verification_activity,title,TEXT,,,Yes,,Activity
+verification_activity,method,TEXT,,,Yes,"method IN ('TEST','ANALYSIS','INSPECTION','DEMONSTRATION')",Method
+verification_activity,result_status,TEXT,,,Yes,"result_status IN ('NOT_PERFORMED','TEST_FIXTURE_PASS','TEST_FIXTURE_FAIL')",There is no plain PASS value. Fixture values are for software tests only
+verification_activity,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+validation_activity,val_id,TEXT,PK,,Yes,val_id LIKE 'SIM-%',SIM-VAL-nnn
+validation_activity,title,TEXT,,,Yes,,Activity
+validation_activity,result_status,TEXT,,,Yes,"result_status IN ('NOT_PERFORMED','TEST_FIXTURE_PASS','TEST_FIXTURE_FAIL')",As for verification
+validation_activity,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+link_risk_control,risk_id,TEXT,PK,risk_scenario.risk_id,Yes,,Foreign key
+link_risk_control,control_id,TEXT,PK,risk_control.control_id,Yes,,Foreign key
+link_risk_control,p1_credit,INTEGER,,,Yes,p1_credit BETWEEN 0 AND 2,Assumed P1 levels removed; 0 for information for safety
+link_risk_control,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+link_need_input,un_id,TEXT,PK,user_need.un_id,Yes,,Foreign key
+link_need_input,di_id,TEXT,PK,design_input.di_id,Yes,,Foreign key
+link_need_input,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+link_input_output,di_id,TEXT,PK,design_input.di_id,Yes,,Foreign key
+link_input_output,do_id,TEXT,PK,design_output.do_id,Yes,,Foreign key
+link_input_output,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+link_input_verification,di_id,TEXT,PK,design_input.di_id,Yes,,Foreign key
+link_input_verification,ver_id,TEXT,PK,verification_activity.ver_id,Yes,,Foreign key
+link_input_verification,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+link_need_validation,un_id,TEXT,PK,user_need.un_id,Yes,,Foreign key
+link_need_validation,val_id,TEXT,PK,validation_activity.val_id,Yes,,Foreign key
+link_need_validation,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+link_control_input,control_id,TEXT,PK,risk_control.control_id,Yes,,Foreign key
+link_control_input,di_id,TEXT,PK,design_input.di_id,Yes,,Foreign key
+link_control_input,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+link_control_verification,control_id,TEXT,PK,risk_control.control_id,Yes,,Foreign key
+link_control_verification,ver_id,TEXT,PK,verification_activity.ver_id,Yes,,Foreign key
+link_control_verification,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+link_control_validation,control_id,TEXT,PK,risk_control.control_id,Yes,,Foreign key
+link_control_validation,val_id,TEXT,PK,validation_activity.val_id,Yes,,Foreign key
+link_control_validation,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+fmea_line,fmea_id,TEXT,PK,,Yes,fmea_id LIKE 'SIM-%',SIM-FMEA-nnn
+fmea_line,item,TEXT,,,Yes,,Component or process
+fmea_line,function,TEXT,,,Yes,,Function
+fmea_line,failure_mode,TEXT,,,Yes,,How it fails
+fmea_line,local_effect,TEXT,,,Yes,,Immediate effect
+fmea_line,cause,TEXT,,,Yes,,Assumed cause
+fmea_line,risk_id,TEXT,,risk_scenario.risk_id,Yes,,Linked risk
+fmea_line,control_id,TEXT,,risk_control.control_id,Yes,,Linked control
+fmea_line,severity,INTEGER,,,Yes,severity BETWEEN 1 AND 5,Copied from the linked risk
+fmea_line,occurrence,INTEGER,,,Yes,occurrence BETWEEN 1 AND 5,1 rare to 5 very common
+fmea_line,detection,INTEGER,,,Yes,detection BETWEEN 1 AND 5,1 almost certain to 5 very unlikely to be detected
+fmea_line,action_priority,TEXT,,,Yes,"action_priority IN ('HIGH','MEDIUM','LOW')",Rule R-07; work order only
+fmea_line,rpn_reference,INTEGER,,,Yes,,"S x O x D, for comparison only; no threshold"
+fmea_line,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+complaint,complaint_id,TEXT,PK,,Yes,complaint_id LIKE 'SIM-%',SIM-CMP-nnn
+complaint,device_name,TEXT,,,Yes,,820.35(a)(1)
+complaint,date_received,TEXT,,,Yes,date(date_received) IS date_received,820.35(a)(2); invented date
+complaint,udi_or_other_id,TEXT,,,Yes,,820.35(a)(3); invented
+complaint,lot,TEXT,,,Yes,lot LIKE 'SIM-LOT-%',Invented lot
+complaint,complainant_name,TEXT,,,Yes,,820.35(a)(4); invented
+complaint,complainant_address,TEXT,,,Yes,,820.35(a)(4); invented
+complaint,complainant_phone,TEXT,,,Yes,,820.35(a)(4); invented
+complaint,description,TEXT,,,Yes,,820.35(a)(5)
+complaint,problem_code,TEXT,,,Yes,,"Project code, not an FDA code"
+complaint,injury_alleged,TEXT,,,Yes,"injury_alleged IN ('YES','NO')",Allegation only
+complaint,sample_status,TEXT,,,Yes,"sample_status IN ('RETURNED','NOT_RETURNED')",Scenario input
+complaint,risk_id,TEXT,,risk_scenario.risk_id,No,,Blank triggers T-07
+complaint,correction_taken,TEXT,,,Yes,,820.35(a)(6)
+complaint,reply_to_complainant,TEXT,,,Yes,,820.35(a)(7)
+complaint,investigation_status,TEXT,,,Yes,"investigation_status IN ('IN_PROGRESS','COMPLETED_SIMULATED','NOT_REQUIRED_JUSTIFIED')",Gate G-02
+complaint,reporting_decision,TEXT,,,Yes,"reporting_decision IN ('PENDING','REPORTABLE_SIMULATED','NOT_REPORTABLE_SIMULATED')",Gate G-08
+complaint,reporting_rationale,TEXT,,,No,"reporting_decision='PENDING' OR TRIM(COALESCE(reporting_rationale,''),char(9,10,13,32))<>''",Why the event is or is not reportable. Required once a decision is made
+complaint,us_30_day_date,TEXT,,,Yes,"us_30_day_date IS date(date_received,'+30 days')",Received + 30 calendar days (US-13)
+complaint,eu_15_day_date,TEXT,,,Yes,"eu_15_day_date IS date(date_received,'+15 days')",Received + 15 days (EU-13); EU-26 may shorten it
+complaint,india_15_day_date,TEXT,,,Yes,"india_15_day_date IS date(date_received,'+15 days')","Received + 15 days, only if IN-11 applies"
+complaint,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+nonconformance,ncr_id,TEXT,PK,,Yes,ncr_id LIKE 'SIM-%',SIM-NCR-nnn
+nonconformance,date_opened,TEXT,,,Yes,date(date_opened) IS date_opened,Invented date
+nonconformance,source,TEXT,,,Yes,,How it was found
+nonconformance,do_id,TEXT,,design_output.do_id,Yes,,Affected output
+nonconformance,description,TEXT,,,Yes,,Scenario text
+nonconformance,disposition,TEXT,,,Yes,,Proposed handling
+nonconformance,status,TEXT,,,Yes,"status IN ('OPEN','CLOSED')",Gate G-09
+nonconformance,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+capa,capa_id,TEXT,PK,,Yes,capa_id LIKE 'SIM-%',SIM-CAPA-nnn
+capa,title,TEXT,,,Yes,,Title
+capa,date_opened,TEXT,,,Yes,date(date_opened) IS date_opened,Invented date
+capa,owner_role,TEXT,,,Yes,owner_role GLOB 'SIM-ROLE-[A-Z]*' AND owner_role NOT GLOB '*[^A-Z-]*',"Role, not a person"
+capa,approver_role,TEXT,,,No,approver_role GLOB 'SIM-ROLE-[A-Z]*' AND approver_role NOT GLOB '*[^A-Z-]*',Must differ from the owner
+capa,problem_statement,TEXT,,,No,,Gate G-01
+capa,trigger_rule,TEXT,,,No,,Gate G-01
+capa,scope,TEXT,,,No,,Gate G-01
+capa,root_cause,TEXT,,,No,,Hypothetical; not taken from any public recall
+capa,root_cause_status,TEXT,,,Yes,"root_cause_status IN ('OPEN','HYPOTHETICAL','CONFIRMED')",Gate G-03
+capa,systemic_cause,TEXT,,,No,,Why the system allowed it
+capa,status,TEXT,,,Yes,"status IN ('OPEN','INVESTIGATION','ACTION_IN_PROGRESS','EFFECTIVENESS_PENDING','CLOSED_SIMULATED')",Closure is trigger-protected
+capa,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+capa_investigation,inv_id,TEXT,PK,,Yes,inv_id LIKE 'SIM-%',SIM-INV-nnn
+capa_investigation,capa_id,TEXT,,capa.capa_id,Yes,,Parent CAPA
+capa_investigation,step,TEXT,,,Yes,,Step
+capa_investigation,method,TEXT,,,Yes,,Method
+capa_investigation,finding_type,TEXT,,,Yes,"finding_type IN ('SIMULATED_SCENARIO','NOT_PERFORMED')",Whether the finding is scenario text
+capa_investigation,finding,TEXT,,,Yes,,Finding or reason not done
+capa_investigation,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+capa_hypothesis,hyp_id,TEXT,PK,,Yes,hyp_id LIKE 'SIM-%',SIM-HYP-nnn
+capa_hypothesis,capa_id,TEXT,,capa.capa_id,Yes,,Parent CAPA
+capa_hypothesis,hypothesis,TEXT,,,Yes,,Possible cause
+capa_hypothesis,category,TEXT,,,Yes,,Cause category
+capa_hypothesis,standing,TEXT,,,Yes,"standing IN ('SUPPORTED_IN_SCENARIO','NOT_EXCLUDED','NOT_TESTED','CONFIRMED')",Current standing
+capa_hypothesis,basis,TEXT,,,Yes,,Reason
+capa_hypothesis,needed_to_resolve,TEXT,,,Yes,,Missing evidence
+capa_hypothesis,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+capa_action,action_id,TEXT,PK,,Yes,action_id LIKE 'SIM-%',SIM-ACT-nnn
+capa_action,capa_id,TEXT,,capa.capa_id,Yes,,Parent CAPA
+capa_action,action_type,TEXT,,,Yes,"action_type IN ('CONTAINMENT','CORRECTIVE','PREVENTIVE')",Type
+capa_action,description,TEXT,,,Yes,,Action
+capa_action,change_type,TEXT,,,Yes,,Kind of change
+capa_action,do_id,TEXT,,design_output.do_id,No,,Output changed
+capa_action,ver_id,TEXT,,verification_activity.ver_id,No,,Verification needed
+capa_action,required_evidence,TEXT,,,Yes,,Evidence for closure
+capa_action,status,TEXT,,,Yes,"status IN ('PLANNED','COMPLETED_SIMULATED')",Gate G-04
+capa_action,due_date,TEXT,,,Yes,date(due_date) IS due_date,Invented date
+capa_action,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+effectiveness_check,eff_id,TEXT,PK,,Yes,eff_id LIKE 'SIM-%',SIM-EFF-nnn
+effectiveness_check,capa_id,TEXT,,capa.capa_id,Yes,,Parent CAPA
+effectiveness_check,objective,TEXT,,,Yes,,What success means
+effectiveness_check,criterion,TEXT,,,Yes,,Pass criterion
+effectiveness_check,minimum_basis,TEXT,,,Yes,,"Minimum time, use or sample"
+effectiveness_check,timing,TEXT,,,Yes,,When
+effectiveness_check,result_status,TEXT,,,Yes,"result_status IN ('NOT_PERFORMED','TEST_FIXTURE_PASS','TEST_FIXTURE_FAIL')",Gate G-06
+effectiveness_check,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+evidence_item,evidence_id,TEXT,PK,,Yes,evidence_id LIKE 'SIM-%',SIM-EVD-nnn
+evidence_item,action_id,TEXT,,capa_action.action_id,No,,Set for action evidence
+evidence_item,eff_id,TEXT,,effectiveness_check.eff_id,No,,Set for effectiveness evidence
+evidence_item,title,TEXT,,,Yes,,Evidence
+evidence_item,evidence_status,TEXT,,,Yes,"evidence_status IN ('MISSING','PRESENT_SIMULATED','TEST_FIXTURE')",Present means a simulated record exists
+evidence_item,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+link_capa_complaint,capa_id,TEXT,PK,capa.capa_id,Yes,,Foreign key
+link_capa_complaint,complaint_id,TEXT,PK,complaint.complaint_id,Yes,,Foreign key
+link_capa_complaint,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+link_capa_ncr,capa_id,TEXT,PK,capa.capa_id,Yes,,Foreign key
+link_capa_ncr,ncr_id,TEXT,PK,nonconformance.ncr_id,Yes,,Foreign key
+link_capa_ncr,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+link_capa_risk,capa_id,TEXT,PK,capa.capa_id,Yes,,Foreign key
+link_capa_risk,risk_id,TEXT,PK,risk_scenario.risk_id,Yes,,Foreign key
+link_capa_risk,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+risk_revision,revision_id,TEXT,PK,,Yes,revision_id LIKE 'SIM-%',SIM-RRV-risk-seq
+risk_revision,risk_id,TEXT,,risk_scenario.risk_id,Yes,,Risk
+risk_revision,seq,INTEGER,,,Yes,,Order
+risk_revision,revision_type,TEXT,,,Yes,"revision_type IN ('INITIAL_TARGET','INTERIM_AFTER_SIGNAL','POST_CAPA_TARGET')",Stage
+risk_revision,capa_id,TEXT,,capa.capa_id,No,,CAPA that caused it
+risk_revision,p1,INTEGER,,,Yes,,P1 at this stage
+risk_revision,probability,INTEGER,,,Yes,,Probability of harm
+risk_revision,level,TEXT,,,Yes,,Matrix level
+risk_revision,reason,TEXT,,,Yes,,Why it changed
+risk_revision,status,TEXT,,,Yes,"status IN ('SUPERSEDED','CURRENT','PROPOSED','APPROVED_SIMULATED')",Gate G-07
+risk_revision,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+capa_gate,gate_id,TEXT,PK,,Yes,TRIM(gate_id)<>'',G-nn
+capa_gate,rule,TEXT,,,Yes,,Condition
+capa_gate,tables_checked,TEXT,,,Yes,,Data used
+capa_gate,data_class,TEXT,,,Yes,data_class='PROJECT_ASSUMPTION',Always PROJECT_ASSUMPTION
+gap_rule,rule_id,TEXT,PK,,Yes,TRIM(rule_id)<>'',T-nn
+gap_rule,rule,TEXT,,,Yes,,Gap condition
+gap_rule,severity,TEXT,,,Yes,,"CRITICAL, MAJOR or MINOR"
+gap_rule,data_class,TEXT,,,Yes,data_class='PROJECT_ASSUMPTION',Always PROJECT_ASSUMPTION
+public_recall,recall_number,TEXT,PK,,Yes,TRIM(recall_number)<>'',FDA recall number
+public_recall,claim_id,TEXT,,evidence_claim.claim_id,Yes,,Evidence claim
+public_recall,event_id,TEXT,,,Yes,,FDA event
+public_recall,firm_initiated,TEXT,,,Yes,,Date
+public_recall,fda_posted,TEXT,,,Yes,,Date
+public_recall,recall_class,TEXT,,,Yes,,"Recall class, not device class"
+public_recall,catalogue_ref,TEXT,,,Yes,,Catalogue number
+public_recall,lot,TEXT,,,Yes,,Lot
+public_recall,k_number,TEXT,,,Yes,,510(k)
+public_recall,quantity_units,INTEGER,,,Yes,,"Units in commerce, not failures"
+public_recall,fda_determined_cause,TEXT,,,Yes,,FDA wording; not a firm's internal root cause
+public_recall,data_class,TEXT,,,Yes,data_class='PUBLIC_EVIDENCE',Always PUBLIC_EVIDENCE
+public_sim_link,link_id,TEXT,PK,,Yes,TRIM(link_id)<>'',LNK-nnn
+public_sim_link,claim_id,TEXT,,evidence_claim.claim_id,Yes,,Public side
+public_sim_link,risk_id,TEXT,,risk_scenario.risk_id,No,,Simulated risk
+public_sim_link,capa_id,TEXT,,capa.capa_id,No,,Simulated CAPA
+public_sim_link,relation,TEXT,,,Yes,relation='INFORMED_BY',Never 'caused by'
+public_sim_link,statement,TEXT,,,Yes,,Reason
+readiness_overlay,item_id,TEXT,PK,readiness_item.item_id,Yes,TRIM(item_id)<>'',Phase 2 item
+readiness_overlay,phase3_status,TEXT,,,Yes,"phase3_status IN ('NOT_STARTED','SIMULATED_INPUT_DEFINED','SIMULATED_DRAFT_EXISTS','PROPOSED_NOT_PERFORMED','CANNOT_BE_SIMULATED_COMPLETE')",There is no COMPLETE value
+readiness_overlay,artefacts,TEXT,,,No,,Related records
+readiness_overlay,data_class,TEXT,,,Yes,data_class='SIMULATED',Always SIMULATED
+qms_link,process_id,TEXT,PK,qms_process.process_id,Yes,,Phase 2 process
+qms_link,table_name,TEXT,PK,,Yes,TRIM(table_name)<>'',Project table
+qms_link,record_note,TEXT,,,Yes,,What shows the process
+qms_link,data_class,TEXT,,,Yes,data_class='PROJECT_ASSUMPTION',Always PROJECT_ASSUMPTION
+claim_link,owner_table,TEXT,PK,,Yes,,Table of the record
+claim_link,owner_id,TEXT,PK,,Yes,,Record ID
+claim_link,claim_id,TEXT,PK,evidence_claim.claim_id,Yes,,Claim
+table_label,table_name,TEXT,PK,,Yes,TRIM(table_name)<>'',Table that has no data_class column
+table_label,applied_label,TEXT,,,Yes,"applied_label IN ('PUBLIC_EVIDENCE','SIMULATED','PROJECT_ASSUMPTION')",Label shown for every row of that table
+table_label,reason,TEXT,,,Yes,,Why this label was chosen
+table_label,data_class,TEXT,,,Yes,data_class='PROJECT_ASSUMPTION',Always PROJECT_ASSUMPTION
+ai_source_check,claim_id,TEXT,PK,evidence_claim.claim_id,Yes,TRIM(claim_id)<>'',Claim that was checked
+ai_source_check,checked_by,TEXT,,,Yes,checked_by='AI_ASSISTED',Always AI_ASSISTED; the owner's own check is confirmed_by_me
+ai_source_check,date_checked,TEXT,,,Yes,date(date_checked) IS date_checked,Date the source was read
+ai_source_check,result,TEXT,,,Yes,"result IN ('SUPPORTED','PARTLY_SUPPORTED','NOT_CHECKED')",Whether the source text supports the claim
+ai_source_check,source_read,TEXT,,,Yes,source_read LIKE 'https://%',Page or document that was read
+ai_source_check,passage,TEXT,,,Yes,,"Section, page or row that was read"
+ai_source_check,note,TEXT,,,No,,Limits of the check
+ai_source_check,data_class,TEXT,,,Yes,data_class='PROJECT_ASSUMPTION',Always PROJECT_ASSUMPTION

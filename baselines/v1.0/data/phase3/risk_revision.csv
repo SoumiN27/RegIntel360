@@ -1,0 +1,7 @@
+revision_id,risk_id,seq,revision_type,capa_id,p1,probability,level,reason,status,data_class
+SIM-RRV-001-1,SIM-RSK-001,1,INITIAL_TARGET,,2,1,ACCEPTABLE,Original target with all control credits,SUPERSEDED,SIMULATED
+SIM-RRV-001-2,SIM-RSK-001,2,INTERIM_AFTER_SIGNAL,SIM-CAPA-001,5,3,REDUCE_FURTHER,Credits for shield controls suspended because the signal questions their basis,CURRENT,SIMULATED
+SIM-RRV-001-3,SIM-RSK-001,3,POST_CAPA_TARGET,SIM-CAPA-001,2,1,ACCEPTABLE,Credits restored only if verification and effectiveness checks pass,PROPOSED,SIMULATED
+SIM-RRV-003-1,SIM-RSK-003,1,INITIAL_TARGET,,2,1,ACCEPTABLE,Original target with all control credits,SUPERSEDED,SIMULATED
+SIM-RRV-003-2,SIM-RSK-003,2,INTERIM_AFTER_SIGNAL,SIM-CAPA-001,4,2,REDUCE_FURTHER,Credits for shield controls suspended because the signal questions their basis,CURRENT,SIMULATED
+SIM-RRV-003-3,SIM-RSK-003,3,POST_CAPA_TARGET,SIM-CAPA-001,2,1,ACCEPTABLE,Credits restored only if verification and effectiveness checks pass,PROPOSED,SIMULATED

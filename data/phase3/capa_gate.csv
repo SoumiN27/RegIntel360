@@ -1,0 +1,11 @@
+gate_id,rule,tables_checked,data_class
+G-01,"Problem statement, scope and trigger are recorded",capa,PROJECT_ASSUMPTION
+G-02,Every linked complaint has its investigation completed or justified,complaint,PROJECT_ASSUMPTION
+G-03,"Root cause status is CONFIRMED, not hypothetical, and the root cause is recorded",capa,PROJECT_ASSUMPTION
+G-04,Every action is completed and has present evidence,"capa_action, evidence_item",PROJECT_ASSUMPTION
+G-05,"At least one verification activity is linked, and every linked one has a pass result",verification_activity,PROJECT_ASSUMPTION
+G-06,Every effectiveness check has passed and has present evidence,"effectiveness_check, evidence_item",PROJECT_ASSUMPTION
+G-07,Risk file is updated: a post-CAPA revision is approved for every linked risk,risk_revision,PROJECT_ASSUMPTION
+G-08,Every linked complaint has a reporting decision and rationale,complaint,PROJECT_ASSUMPTION
+G-09,Every linked nonconformance is closed,nonconformance,PROJECT_ASSUMPTION
+G-10,Approver is recorded and differs from the owner,capa,PROJECT_ASSUMPTION

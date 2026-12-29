@@ -1,0 +1,12 @@
+evidence_id,action_id,eff_id,title,evidence_status,data_class
+SIM-EVD-001,SIM-ACT-001,,Simulated hold record,PRESENT_SIMULATED,SIMULATED
+SIM-EVD-002,SIM-ACT-002,,Simulated health hazard evaluation outline,PRESENT_SIMULATED,SIMULATED
+SIM-EVD-003,SIM-ACT-003,,Drawing revision,MISSING,SIMULATED
+SIM-EVD-004,SIM-ACT-004,,Tolerance analysis report,MISSING,SIMULATED
+SIM-EVD-005,SIM-ACT-005,,Engagement test report,MISSING,SIMULATED
+SIM-EVD-006,SIM-ACT-008,,Pull-through test report,MISSING,SIMULATED
+SIM-EVD-007,SIM-ACT-006,,Released inspection plan,MISSING,SIMULATED
+SIM-EVD-008,SIM-ACT-007,,Safety function review record,MISSING,SIMULATED
+SIM-EVD-009,,SIM-EFF-001,Verification summary,MISSING,SIMULATED
+SIM-EVD-010,,SIM-EFF-002,Complaint trend report with exposure data,MISSING,SIMULATED
+SIM-EVD-011,,SIM-EFF-003,Inspection records for three lots,MISSING,SIMULATED

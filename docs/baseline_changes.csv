@@ -1,0 +1,139 @@
+file,change,record,column,v1_0,current
+IMPLEMENTATION_SPEC.md,file changed,,,,
+RegIntel360_Phase3_Workbook.xlsx,file changed,,,,
+data/phase3/capa.csv,cell changed,SIM-CAPA-001,problem_statement,"Three simulated complaints of shield non-engagement and one of pull-through within 90 days, one alleging a needlestick","Three simulated complaints of shield non-engagement and one of pull-through within 90 days, one alleging a needlestick. One complaint of user bypass (SIM-CMP-007) is included to test the use-related hypothesis SIM-HYP-003"
+data/phase3/capa.csv,cell changed,SIM-CAPA-001,status,EFFECTIVENESS_PENDING,ACTION_IN_PROGRESS
+data/phase3/capa_gate.csv,cell changed,G-03,rule,"Root cause status is CONFIRMED, not hypothetical","Root cause status is CONFIRMED, not hypothetical, and the root cause is recorded"
+data/phase3/claim_link.csv,row added,readiness_overlay / RC-04 / US-20,,,
+data/phase3/claim_link.csv,row removed,readiness_overlay / RC-03 / US-20,,,
+data/phase3/issue_addendum.csv,row added,I-19,,,
+data/phase3/issue_addendum.csv,row added,I-20,,,
+data/phase3/issue_addendum.csv,row added,I-21,,,
+data/phase3/issue_addendum.csv,row added,I-22,,,
+data/phase3/issue_addendum.csv,row added,I-23,,,
+data/phase3/issue_addendum.csv,row added,I-24,,,
+data/phase3/issue_addendum.csv,row added,I-25,,,
+data/phase3/link_capa_risk.csv,row added,SIM-CAPA-001 / SIM-RSK-002,,,
+data/phase3/link_capa_risk.csv,row added,SIM-CAPA-001 / SIM-RSK-005,,,
+data/phase3/link_capa_risk.csv,row added,SIM-CAPA-001 / SIM-RSK-014,,,
+data/phase3/risk_revision.csv,row added,SIM-RRV-002-1,,,
+data/phase3/risk_revision.csv,row added,SIM-RRV-002-2,,,
+data/phase3/risk_revision.csv,row added,SIM-RRV-002-3,,,
+data/phase3/risk_revision.csv,row added,SIM-RRV-005-1,,,
+data/phase3/risk_revision.csv,row added,SIM-RRV-005-2,,,
+data/phase3/risk_revision.csv,row added,SIM-RRV-005-3,,,
+data/phase3/risk_revision.csv,row added,SIM-RRV-014-1,,,
+data/phase3/risk_revision.csv,row added,SIM-RRV-014-2,,,
+data/phase3/risk_revision.csv,row added,SIM-RRV-014-3,,,
+data/phase4/ai_source_check.csv,file added,,,,
+data/phase4/table_label.csv,file added,,,,
+data/snapshots/openfda_2026-12-29/2021_event_type.json,file added,,,,
+data/snapshots/openfda_2026-12-29/2021_product_problems.json,file added,,,,
+data/snapshots/openfda_2026-12-29/2022_event_type.json,file added,,,,
+data/snapshots/openfda_2026-12-29/2022_product_problems.json,file added,,,,
+data/snapshots/openfda_2026-12-29/2023_event_type.json,file added,,,,
+data/snapshots/openfda_2026-12-29/2023_product_problems.json,file added,,,,
+data/snapshots/openfda_2026-12-29/2024_event_type.json,file added,,,,
+data/snapshots/openfda_2026-12-29/2024_product_problems.json,file added,,,,
+data/snapshots/openfda_2026-12-29/2025_event_type.json,file added,,,,
+data/snapshots/openfda_2026-12-29/2025_product_problems.json,file added,,,,
+data/snapshots/openfda_2026-12-29/all_years_date_received.json,file added,,,,
+data/snapshots/openfda_2026-12-29/recall_Z-0025-2024.json,file added,,,,
+data/snapshots/openfda_2026-12-29/recall_Z-0530-2027.json,file added,,,,
+data/snapshots/openfda_2026-12-29/snapshot.json,file added,,,,
+data/snapshots/openfda_2026-12-29/window_date_received.json,file added,,,,
+data/snapshots/openfda_2026-12-29/window_event_type.json,file added,,,,
+data/snapshots/openfda_2026-12-29/window_product_problems.json,file added,,,,
+docs/acceptance_cases.csv,row added,AC-36,,,
+docs/acceptance_cases.csv,row added,AC-37,,,
+docs/acceptance_cases.csv,row added,AC-38,,,
+docs/acceptance_cases.csv,row added,AC-39,,,
+docs/acceptance_cases.csv,row added,AC-40,,,
+docs/acceptance_cases.csv,row added,AC-41,,,
+docs/acceptance_cases.csv,row added,AC-42,,,
+docs/acceptance_cases.csv,row added,AC-43,,,
+docs/acceptance_cases.csv,row added,AC-44,,,
+docs/acceptance_cases.csv,row added,AC-45,,,
+docs/acceptance_cases.csv,row added,AC-46,,,
+docs/acceptance_cases.csv,row added,AC-47,,,
+docs/acceptance_cases.csv,row added,AC-48,,,
+docs/baseline_version.txt,file added,,,,
+docs/data_dictionary.csv,cell changed,capa / approver_role,validation,,approver_role GLOB 'SIM-ROLE-[A-Z]*' AND approver_role NOT GLOB '*[^A-Z-]*'
+docs/data_dictionary.csv,cell changed,capa / date_opened,validation,date(date_opened) IS NOT NULL,date(date_opened) IS date_opened
+docs/data_dictionary.csv,cell changed,capa / owner_role,validation,,owner_role GLOB 'SIM-ROLE-[A-Z]*' AND owner_role NOT GLOB '*[^A-Z-]*'
+docs/data_dictionary.csv,cell changed,capa_action / action_id,validation,,action_id LIKE 'SIM-%'
+docs/data_dictionary.csv,cell changed,capa_action / due_date,validation,,date(due_date) IS due_date
+docs/data_dictionary.csv,cell changed,capa_gate / gate_id,validation,,TRIM(gate_id)<>''
+docs/data_dictionary.csv,cell changed,capa_hypothesis / hyp_id,validation,,hyp_id LIKE 'SIM-%'
+docs/data_dictionary.csv,cell changed,capa_investigation / inv_id,validation,,inv_id LIKE 'SIM-%'
+docs/data_dictionary.csv,cell changed,class_pathway / row_id,description,"Phase 2 column, unchanged","Phase 2 column; data unchanged, check added in v1.1"
+docs/data_dictionary.csv,cell changed,class_pathway / row_id,validation,,TRIM(row_id)<>''
+docs/data_dictionary.csv,cell changed,comparator / device,description,"Phase 2 column, unchanged","Phase 2 column; data unchanged, check added in v1.1"
+docs/data_dictionary.csv,cell changed,comparator / device,key,,PK
+docs/data_dictionary.csv,cell changed,comparator / device,required,No,Yes
+docs/data_dictionary.csv,cell changed,comparator / device,validation,,TRIM(device)<>''
+docs/data_dictionary.csv,cell changed,comparator / jurisdiction,description,"Phase 2 column, unchanged","Phase 2 column; data unchanged, check added in v1.1"
+docs/data_dictionary.csv,cell changed,comparator / jurisdiction,key,,PK
+docs/data_dictionary.csv,cell changed,comparator / jurisdiction,required,No,Yes
+docs/data_dictionary.csv,cell changed,comparator / jurisdiction,validation,,TRIM(jurisdiction)<>''
+docs/data_dictionary.csv,cell changed,complaint / date_received,validation,date(date_received) IS NOT NULL,date(date_received) IS date_received
+docs/data_dictionary.csv,cell changed,complaint / eu_15_day_date,validation,,"eu_15_day_date IS date(date_received,'+15 days')"
+docs/data_dictionary.csv,cell changed,complaint / india_15_day_date,validation,,"india_15_day_date IS date(date_received,'+15 days')"
+docs/data_dictionary.csv,cell changed,complaint / reporting_rationale,description,Required once decided,Why the event is or is not reportable. Required once a decision is made
+docs/data_dictionary.csv,cell changed,complaint / reporting_rationale,required,Yes,No
+docs/data_dictionary.csv,cell changed,complaint / reporting_rationale,validation,reporting_decision='PENDING' OR reporting_rationale IS NOT NULL,"reporting_decision='PENDING' OR TRIM(COALESCE(reporting_rationale,''),char(9,10,13,32))<>''"
+docs/data_dictionary.csv,cell changed,complaint / us_30_day_date,validation,,"us_30_day_date IS date(date_received,'+30 days')"
+docs/data_dictionary.csv,cell changed,data_provenance / data_class,description,"Phase 2 column, unchanged","Phase 2 column; data unchanged, check added in v1.1"
+docs/data_dictionary.csv,cell changed,data_provenance / data_class,validation,,TRIM(data_class)<>''
+docs/data_dictionary.csv,cell changed,device_profile / field_id,description,"Phase 2 column, unchanged","Phase 2 column; data unchanged, check added in v1.1"
+docs/data_dictionary.csv,cell changed,device_profile / field_id,validation,,TRIM(field_id)<>''
+docs/data_dictionary.csv,cell changed,effectiveness_check / eff_id,validation,,eff_id LIKE 'SIM-%'
+docs/data_dictionary.csv,cell changed,evidence_claim / claim_id,description,"Phase 2 column, unchanged","Phase 2 column; data unchanged, check added in v1.1"
+docs/data_dictionary.csv,cell changed,evidence_claim / claim_id,validation,,TRIM(claim_id)<>''
+docs/data_dictionary.csv,cell changed,evidence_claim / confirmed_by_me,description,"Phase 2 column, unchanged","Phase 2 column; data unchanged, check added in v1.1"
+docs/data_dictionary.csv,cell changed,evidence_claim / confirmed_by_me,required,No,Yes
+docs/data_dictionary.csv,cell changed,evidence_claim / confirmed_by_me,validation,,"confirmed_by_me IN ('No','Yes')"
+docs/data_dictionary.csv,cell changed,evidence_item / evidence_id,validation,,evidence_id LIKE 'SIM-%'
+docs/data_dictionary.csv,cell changed,gap_rule / rule_id,validation,,TRIM(rule_id)<>''
+docs/data_dictionary.csv,cell changed,issue / issue_id,description,"Phase 2 column, unchanged","Phase 2 column; data unchanged, check added in v1.1"
+docs/data_dictionary.csv,cell changed,issue / issue_id,validation,,TRIM(issue_id)<>''
+docs/data_dictionary.csv,cell changed,nonconformance / date_opened,validation,date(date_opened) IS NOT NULL,date(date_opened) IS date_opened
+docs/data_dictionary.csv,cell changed,openfda_by_year / data_class,description,"Phase 2 column, unchanged","Phase 2 column; data unchanged, check added in v1.1"
+docs/data_dictionary.csv,cell changed,openfda_by_year / data_class,required,No,Yes
+docs/data_dictionary.csv,cell changed,openfda_by_year / data_class,validation,,data_class='PUBLIC_EVIDENCE'
+docs/data_dictionary.csv,cell changed,openfda_problem / data_class,description,"Phase 2 column, unchanged","Phase 2 column; data unchanged, check added in v1.1"
+docs/data_dictionary.csv,cell changed,openfda_problem / data_class,required,No,Yes
+docs/data_dictionary.csv,cell changed,openfda_problem / data_class,validation,,data_class='PUBLIC_EVIDENCE'
+docs/data_dictionary.csv,cell changed,openfda_problem / product_problem,description,"Phase 2 column, unchanged","Phase 2 column; data unchanged, check added in v1.1"
+docs/data_dictionary.csv,cell changed,openfda_problem / product_problem,validation,,TRIM(product_problem)<>''
+docs/data_dictionary.csv,cell changed,p2_level / p2_class,validation,,TRIM(p2_class)<>''
+docs/data_dictionary.csv,cell changed,public_recall / recall_number,validation,,TRIM(recall_number)<>''
+docs/data_dictionary.csv,cell changed,public_sim_link / link_id,validation,,TRIM(link_id)<>''
+docs/data_dictionary.csv,cell changed,qms_link / table_name,validation,,TRIM(table_name)<>''
+docs/data_dictionary.csv,cell changed,qms_process / process_id,description,"Phase 2 column, unchanged","Phase 2 column; data unchanged, check added in v1.1"
+docs/data_dictionary.csv,cell changed,qms_process / process_id,validation,,TRIM(process_id)<>''
+docs/data_dictionary.csv,cell changed,readiness_item / item_id,description,"Phase 2 column, unchanged","Phase 2 column; data unchanged, check added in v1.1"
+docs/data_dictionary.csv,cell changed,readiness_item / item_id,validation,,TRIM(item_id)<>''
+docs/data_dictionary.csv,cell changed,readiness_item / simulated_status,description,"Phase 2 column, unchanged","Phase 2 column; data unchanged, check added in v1.1"
+docs/data_dictionary.csv,cell changed,readiness_item / simulated_status,required,No,Yes
+docs/data_dictionary.csv,cell changed,readiness_item / simulated_status,validation,,"simulated_status IN ('NOT STARTED','NOT PERFORMED','SIMULATED DRAFT PLANNED')"
+docs/data_dictionary.csv,cell changed,readiness_overlay / item_id,validation,,TRIM(item_id)<>''
+docs/data_dictionary.csv,cell changed,risk_revision / revision_id,validation,,revision_id LIKE 'SIM-%'
+docs/data_dictionary.csv,cell changed,standard / std_id,description,"Phase 2 column, unchanged","Phase 2 column; data unchanged, check added in v1.1"
+docs/data_dictionary.csv,cell changed,standard / std_id,validation,,TRIM(std_id)<>''
+docs/data_dictionary.csv,row added,ai_source_check / checked_by,,,
+docs/data_dictionary.csv,row added,ai_source_check / claim_id,,,
+docs/data_dictionary.csv,row added,ai_source_check / data_class,,,
+docs/data_dictionary.csv,row added,ai_source_check / date_checked,,,
+docs/data_dictionary.csv,row added,ai_source_check / note,,,
+docs/data_dictionary.csv,row added,ai_source_check / passage,,,
+docs/data_dictionary.csv,row added,ai_source_check / result,,,
+docs/data_dictionary.csv,row added,ai_source_check / source_read,,,
+docs/data_dictionary.csv,row added,table_label / applied_label,,,
+docs/data_dictionary.csv,row added,table_label / data_class,,,
+docs/data_dictionary.csv,row added,table_label / reason,,,
+docs/data_dictionary.csv,row added,table_label / table_name,,,
+docs/load_order.csv,row added,54,,,
+docs/load_order.csv,row added,55,,,
+schema/rules.sql,file changed,,,,
+schema/schema.sql,file changed,,,,

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "regintel360"
+version = "1.0.0"
+description = "Educational regulatory-intelligence demonstrator for a fictional device (RI360-PIVC). Not a validated system."
+requires-python = ">=3.11"
+authors = [{ name = "Soumi Nath" }]
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["streamlit>=1.69", "pandas>=3", "openpyxl>=3.1"]  # exact versions: requirements.txt
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+xfail_strict = true
+markers = ["ac(case_id): implements one row of docs/acceptance_cases.csv"]

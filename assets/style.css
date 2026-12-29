@@ -1,0 +1,58 @@
+/* Navy, white, slate and teal. Layout only: every label and status is real text. */
+[data-testid="stMainBlockContainer"] { max-width: 1160px; padding-left: 2.2rem; padding-right: 2.2rem; }
+h1, h2, h3 { color: #0f2438; letter-spacing: -0.01em; }
+
+/* Disclaimer strip under every page title */
+.st-key-disclaimer { background: #f4f7f9; border-radius: 6px; padding: 0.55rem 0.9rem; }
+.st-key-disclaimer [data-testid="stCaptionContainer"] { margin-bottom: 0; }
+[data-testid="stMain"] [data-testid="stCaptionContainer"] { color: #475569; opacity: 1; }
+[data-testid="stMain"] [data-testid="stCaptionContainer"] p { color: #475569; font-size: 0.87rem; }
+[data-testid="stMain"] .st-key-disclaimer p { margin: 0; }
+
+/* One status strip with dividers, instead of separate cards */
+[class*="st-key-strip-"] [data-testid="stColumn"] + [data-testid="stColumn"] { border-left: 1px solid #d8e0e8; padding-left: 1.1rem; }
+[class*="st-key-strip-"] [data-testid="stMetricLabel"] p { color: #475569; }
+
+/* Tables */
+[data-testid="stTable"] thead th { background: #f4f7f9; }
+[data-testid="stTable"] thead th * { color: #475569; font-weight: 600; }
+[data-testid="stTable"] td { vertical-align: top; }
+[data-testid="stTable"] td:first-child * { white-space: nowrap; }
+/* Record IDs are marked as code so that they never break at a hyphen */
+[data-testid="stTable"] td code { white-space: nowrap; font: inherit; color: inherit; background: none; padding: 0; }
+
+/* Lifecycle strip (overview) */
+.flow { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 22px; margin: 0.4rem 0 0.7rem; }
+.flow a { position: relative; display: block; padding: 0.8rem 0.85rem; border-radius: 6px; background: #f4f7f9; border: 1px solid #d8e0e8; color: #1e2b3a; text-decoration: none; }
+.flow a:hover, .flow a:focus-visible { border-color: #0f766e; background: #eef7f6; }
+.flow a:not(:last-child)::after { content: "\2192"; position: absolute; right: -19px; top: 38%; color: #0f766e; font-weight: 700; }
+.flow .step { color: #0f766e; font-size: 0.8rem; font-weight: 650; }
+.flow .step, .flow .number, .flow .detail { display: block; }
+.flow .number { font-size: 1.12rem; font-weight: 700; line-height: 1.3; color: #0f2438; margin: 0.2rem 0 0.3rem; }
+.flow .detail { font-size: 0.85rem; color: #475569; line-height: 1.35; }
+.loop { font-size: 0.88rem; color: #475569; }
+
+/* Record thread (traceability) */
+.thread { margin: 0.3rem 0 0.8rem; }
+.thread .stage { display: grid; grid-template-columns: 2.2rem 13rem 1fr; gap: 0.8rem; position: relative; padding-bottom: 1.1rem; }
+.thread .stage:not(:last-child)::before { content: ""; position: absolute; left: 0.95rem; top: 1.9rem; bottom: 0; width: 2px; background: #b9d9d6; }
+.thread .dot { width: 1.9rem; height: 1.9rem; border-radius: 50%; background: #0f2438; color: #fff; display: grid; place-items: center; font-weight: 650; font-size: 0.85rem; }
+.thread .name { font-weight: 650; color: #0f2438; }
+.thread .why { color: #475569; font-size: 0.86rem; }
+.thread .record { display: grid; grid-template-columns: 7.2rem 1fr auto; gap: 0.7rem; padding: 0.28rem 0; border-bottom: 1px solid #e8edf2; }
+.thread .id { font-weight: 600; white-space: nowrap; }
+.thread .state { color: #475569; text-align: right; white-space: nowrap; }
+
+@media (max-width: 1200px) and (min-width: 901px) {
+  .flow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .flow a:nth-child(3)::after { content: ""; }
+}
+@media (max-width: 900px) {
+  [class*="st-key-strip-"] [data-testid="stColumn"] + [data-testid="stColumn"] { border-left: 0; padding-left: 0; }
+  .flow { grid-template-columns: 1fr; }
+  .flow a:not(:last-child)::after { content: "\2193"; right: 50%; top: auto; bottom: -21px; }
+  .thread .stage { grid-template-columns: 2.2rem 1fr; }
+  .thread .records { grid-column: 2; }
+  .thread .record { grid-template-columns: 1fr; gap: 0; }
+  .thread .state { text-align: left; }
+}

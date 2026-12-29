@@ -1,0 +1,7 @@
+device,jurisdiction,provisional_class,basis,source_url,status,open_point
+Reusable insulin pen,US,Class II,21 CFR 880.5860; code NSC (pen injector),https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?ID=NSC,PARTIAL,"At least one reusable insulin pen (K240774) was cleared under code FMF, so the code needs checking"
+Reusable insulin pen,EU,Class IIb,MDR Rule 6; MDCG 2021-24 Rev.1 p. 37 names refillable insulin pens,https://health.ec.europa.eu/document/download/cbb19821-a517-4e13-bf87-fdc6ddd1782e_en,PARTIAL,Record the rule wording
+Reusable insulin pen,India,Not confirmed,"2017 list has pen needles (166) and 'Medication Injector' (167), both Class B; no pen entry found",https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/medical-device/Classificationg1.pdf,OPEN,Pages after 33 and later lists not searched
+Self-test glucose system,US,Class II,21 CFR 862.1345; code NBW,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm?id=NBW,PARTIAL,Read the 2020 OTC guidance
+Self-test glucose system,EU,Class C,"IVDR Annex VIII, Rule 4(a); the glucose exception covers urine only",https://legislation.gov.uk/eur/2017/746/annex/VIII/adopted?view=plain,PARTIAL,Confirm in EUR-Lex and MDCG 2020-16 Rev.5
+Self-test glucose system,India,Class C,"CDSCO list: glucometer, regulated as an IVD",https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/MD%20final%20classification%20list%20merged.pdf,PARTIAL,Check strips and later IVD lists

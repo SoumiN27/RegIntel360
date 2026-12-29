@@ -1,0 +1,3 @@
+recall_number,claim_id,event_id,firm_initiated,fda_posted,recall_class,catalogue_ref,lot,k_number,quantity_units,fda_determined_cause,data_class
+Z-0025-2024,PM-03,92970,2023-08-29,2023-10-03,Class II,386862,2238464,K220584,98000,Process change control,PUBLIC_EVIDENCE
+Z-0530-2027,PM-04,99848,2026-09-02,2026-11-23,Class II,386862,5335702,K251155,200000,Process control,PUBLIC_EVIDENCE

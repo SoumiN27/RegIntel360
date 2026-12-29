@@ -1,0 +1,17 @@
+std_id,standard,subject_in_own_words,us_status,eu_status,applicability_to_ri360_pivc,rationale,open_check
+S-01,ISO 13485:2016,Quality management systems,Incorporated by reference in 21 CFR 820.7,Harmonised (EN ISO 13485:2016 + AC + A11),Applicable,Legally required content in the US through the QMSR,Read online; do not copy text
+S-02,ISO 14971:2019,Risk management process,Recognition not checked,Harmonised (EN ISO 14971:2019 + A11),Applicable,India's Fifth Schedule 7.1 also refers to it,Check FDA recognition
+S-03,ISO 10555-1:2023,General requirements for sterile single-use intravascular catheters,"Recognised, 6-499",Not on the harmonised list,Applicable,Device is a sterile single-use intravascular catheter,Scope check on iso.org
+S-04,ISO 10555-5:2013,Over-needle peripheral catheters,"Recognised, 6-303",Not on the harmonised list,Applicable,Closest match to the device type,Check for a newer edition
+S-05,ISO 23908:2024,Sharps injury protection mechanisms,"Recognised, 6-507",Harmonised as EN ISO 23908:2025,Applicable,Covers introducers for catheters; device has a tip shield,FOZ page also lists the 2011 edition (6-273); confirm transition
+S-06,ISO 80369-7,Luer connectors for intravascular use,Not checked,Not on the harmonised list (parts 1 and 2 are),Likely applicable,Hub has a luer connector,Confirm edition and FDA recognition
+S-07,ISO 10993-1,Biological evaluation planning,Not checked,Harmonised as EN ISO 10993-1:2025,Applicable,Blood and tissue contact,Confirm which edition FDA recognises
+S-08,"ISO 10993-4, -5, -10, -23","Blood interaction, cytotoxicity, sensitisation, irritation",Not checked,Harmonised (several amended),Likely applicable,Endpoints depend on the Part 1 evaluation,Do not list endpoints as required yet
+S-09,ISO 10993-7,Ethylene oxide residuals,Not checked,Harmonised as EN ISO 10993-7:2026,Conditional,Only if EO sterilisation is kept,Tied to DP-11
+S-10,ISO 11135,Ethylene oxide sterilisation,Not checked,Harmonised (EN ISO 11135:2014 + A1),Conditional,Only if EO sterilisation is kept,Tied to DP-11
+S-11,ISO 11607-1 and -2,Packaging for sterilised devices,Not checked,Harmonised (2020 + A1:2023),Applicable,Supplied sterile,Confirm FDA-recognised edition
+S-12,ISO 15223-1,Label symbols,Not checked,Harmonised (EN ISO 15223-1:2021 + A1:2025),Likely applicable,Labels use symbols,Confirm US symbol rules
+S-13,IEC 62366-1,Usability engineering,Not checked,Not checked,Likely applicable,Shield failure has use-related causes,Read with FDA's 2026 human factors content guidance
+S-14,ISO 10555-4:2023,Balloon dilatation catheters,"Recognised, 6-498 (on FOZ page)",Not on the harmonised list,Not applicable,No balloon,None: shows a listed standard is not automatically applicable
+S-15,ISO 18193 and ISO 11658,Extracorporeal circulation products,"Recognised, 3-176 and 3-183 (on FOZ page)",Not checked,Not applicable,No extracorporeal use,None
+S-16,BIS (Indian) standards,National equivalents,Not applicable,Not applicable,To be determined,Rule 7 gives BIS standards priority in India,Search BIS and CDSCO's MHD list of 2025-10-22

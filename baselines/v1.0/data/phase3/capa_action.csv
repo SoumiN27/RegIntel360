@@ -1,0 +1,9 @@
+action_id,capa_id,action_type,description,change_type,do_id,ver_id,required_evidence,status,due_date,data_class
+SIM-ACT-001,SIM-CAPA-001,CONTAINMENT,Place remaining simulated stock of A01 and A02 on hold,NONE,,,Hold record,COMPLETED_SIMULATED,2026-05-22,SIMULATED
+SIM-ACT-002,SIM-CAPA-001,CONTAINMENT,Assess the need for a field action,NONE,,,Health hazard evaluation outline,COMPLETED_SIMULATED,2026-05-25,SIMULATED
+SIM-ACT-003,SIM-CAPA-001,CORRECTIVE,Add the shield-to-needle interference and tolerance to the shield drawing as a critical characteristic,DESIGN_CHANGE,SIM-DO-002,,Approved drawing revision,PLANNED,2026-06-30,SIMULATED
+SIM-ACT-004,SIM-CAPA-001,CORRECTIVE,Carry out a worst-case tolerance analysis,VERIFICATION,,SIM-VER-004,Approved analysis report,PLANNED,2026-07-15,SIMULATED
+SIM-ACT-005,SIM-CAPA-001,CORRECTIVE,Repeat engagement verification on the revised design,VERIFICATION,,SIM-VER-002,Approved engagement test report,PLANNED,2026-08-31,SIMULATED
+SIM-ACT-006,SIM-CAPA-001,CORRECTIVE,Introduce incoming inspection of the critical characteristic,PROCESS_CHANGE,SIM-DO-012,,Released inspection plan,PLANNED,2026-08-31,SIMULATED
+SIM-ACT-007,SIM-CAPA-001,PREVENTIVE,Review all safety functions for toleranced critical characteristics,REVIEW,,,Review record,PLANNED,2026-07-31,SIMULATED
+SIM-ACT-008,SIM-CAPA-001,CORRECTIVE,Repeat pull-through verification on the revised design,VERIFICATION,,SIM-VER-003,Approved pull-through test report,PLANNED,2026-08-31,SIMULATED

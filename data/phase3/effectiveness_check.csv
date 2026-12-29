@@ -1,0 +1,4 @@
+eff_id,capa_id,objective,criterion,minimum_basis,timing,result_status,data_class
+SIM-EFF-001,SIM-CAPA-001,Revised design meets pre-approved acceptance criteria,All shield verification activities complete and accepted,Limits set in the protocol before testing,Before release of the revised design,NOT_PERFORMED,SIMULATED
+SIM-EFF-002,SIM-CAPA-001,The problem does not recur in the field,No confirmed non-engagement complaint attributed to the same cause,"180 days AND a minimum number of units used, fixed before the check starts",180 days after implementation,NOT_PERFORMED,SIMULATED
+SIM-EFF-003,SIM-CAPA-001,The new inspection is working,Critical characteristic recorded and accepted on three consecutive lots,Three lots,After the third lot,NOT_PERFORMED,SIMULATED

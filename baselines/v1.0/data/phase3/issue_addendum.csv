@@ -1,0 +1,7 @@
+issue_id,type,issue,effect,action,status
+I-13,Resolved gap,"EU shorter reporting limits, Class IIa PSUR frequency and the remaining 510(k) content are now read at source","Completes notes on EU-13, EU-14 and US-05","See EU-26, EU-27 and US-20. Baseline rows are unchanged",Closed
+I-14,Partly resolved,I-12 clinical evidence: the EU basis is now recorded as EU-28; FDA expectations for this device type are not researched,RC-20 is only partly based,Read FDA's intravascular catheter 510(k) guidance,Open
+I-15,Assumption,"Risk scales, control credits, FMEA scores and the signal rule are project-defined",No clinical or test data supports them,State this whenever scores are shown,Open
+I-16,Assumption,Design inputs have no numerical acceptance criteria,Verification cannot be planned in detail,Set limits only after reading the standards,Open
+I-17,Dependency,Phase 2 reading tasks are still marked 'No' in the baseline,Classification is not yet confirmed by you,Complete My_Verification items 1-6,Open
+I-18,Definition,The severity scale does not equal FDA's 'serious injury' definition,Reporting decisions could be confused with risk scores,"Decide reportability from US-21 and US-22, never from the severity score",Closed

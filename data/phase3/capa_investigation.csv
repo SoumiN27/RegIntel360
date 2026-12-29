@@ -1,0 +1,7 @@
+inv_id,capa_id,step,method,finding_type,finding,data_class
+SIM-INV-001,SIM-CAPA-001,Confirm the event descriptions,Complaint records reviewed for common features,SIMULATED_SCENARIO,Problem codes group into non-engagement and pull-through,SIMULATED
+SIM-INV-002,SIM-CAPA-001,Examine returned devices,Visual and functional examination of returned units,NOT_PERFORMED,No physical device exists,SIMULATED
+SIM-INV-003,SIM-CAPA-001,Review lot records,Compare scenario lots A01 and A02,SIMULATED_SCENARIO,Both lots used the same shield drawing revision,SIMULATED
+SIM-INV-004,SIM-CAPA-001,Review the design record,"Trace the shield function through inputs, outputs and verification",SIMULATED_SCENARIO,"Interference is not toleranced on SIM-DO-002, and no worst-case analysis was planned at that revision",SIMULATED
+SIM-INV-005,SIM-CAPA-001,Test the hypothesis,Worst-case tolerance analysis and engagement test,NOT_PERFORMED,SIM-VER-004 and SIM-VER-002 remain proposed,SIMULATED
+SIM-INV-006,SIM-CAPA-001,Check for wider impact,Look for other safety functions without critical characteristics,NOT_PERFORMED,Planned as SIM-ACT-007,SIMULATED

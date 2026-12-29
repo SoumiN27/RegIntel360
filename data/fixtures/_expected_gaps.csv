@@ -1,0 +1,6 @@
+gap_id,rule_id,record_table,record_id
+GAP-1,T-01,user_need,SIM-TST-UN-901
+GAP-2,T-03,design_input,SIM-TST-DI-902
+GAP-3,T-04,risk_scenario,SIM-TST-RSK-903
+GAP-4,T-05,risk_control,SIM-TST-CTL-904
+GAP-5,T-07,complaint,SIM-TST-CMP-905

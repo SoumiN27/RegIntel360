@@ -1,0 +1,6 @@
+hyp_id,capa_id,hypothesis,category,standing,basis,needed_to_resolve,data_class
+SIM-HYP-001,SIM-CAPA-001,Shield interference not defined as a critical characteristic,DESIGN_OUTPUT,SUPPORTED_IN_SCENARIO,Design record gap (SIM-INV-004),Tolerance analysis and engagement test,SIMULATED
+SIM-HYP-002,SIM-CAPA-001,Assembly variation leaves the shield unseated,MANUFACTURING,NOT_EXCLUDED,No assembly records exist in the scenario,Assembly record review,SIMULATED
+SIM-HYP-003,SIM-CAPA-001,User technique prevents full withdrawal,USE,NOT_EXCLUDED,"SIM-CMP-007 describes a bypass, but the other complaints do not",Simulated clinical use (SIM-VAL-001),SIMULATED
+SIM-HYP-004,SIM-CAPA-001,Sterilisation or ageing changes the spring force,MATERIAL,NOT_TESTED,No ageing data,Engagement test on aged samples,SIMULATED
+SIM-HYP-005,SIM-CAPA-001,Supplier part variation,SUPPLIER,NOT_TESTED,No incoming inspection of this feature,Inspection plan (SIM-DO-012),SIMULATED

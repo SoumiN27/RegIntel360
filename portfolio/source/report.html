@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>RegIntel 360 technical report</title><meta name="author" content="Soumi Nath"><link rel="stylesheet" href="print.css"></head><body>
+<p style="margin-top:16mm;color:#0f766e;font-weight:600">Technical project report</p>
+<h1>RegIntel 360</h1>
+<p class="lead">A regulatory and quality file for one fictional peripheral IV catheter, built as a working application. It links public requirements to risk, design controls, complaints and CAPA.</p>
+<p><b>Soumi Nath</b>, M.Tech Biomedical Science and Engineering, IIT Guwahati</p>
+<p>Independent, AI-assisted biomedical engineering portfolio project. App version 1.0.0, data baseline 1.1.0, December 2026.</p>
+<div class="note"><p><b>Read this first.</b> RI360-PIVC is a fictional device. This is an educational demonstrator, not a validated quality system. No approval, certification, compliance or completed device testing is claimed. Complaints, risks and CAPA records are invented. All risk scores are project-defined assumptions.</p></div>
+<h2>Summary</h2>
+<p>Regulatory, risk and quality records often sit in separate documents. When a complaint arrives, someone must work out which risk it touches, which control has failed, which design input is affected and what evidence would justify closing the action. This project builds that chain for one device and makes software enforce it.</p>
+<p>The result is a ten-page application on top of a rule-enforcing database. Its central example follows three simulated complaints about a needle shield that did not engage. They trigger a signal, suspend the credit of two risk controls, raise five risks and open a CAPA. The CAPA cannot be closed, because the evidence does not exist. The database refuses, not only the button.</p>
+<div class="facts"><div><b>70</b>public claims from the US, EU and India</div><div><b>16</b>simulated risks, each calculated twice</div><div><b>8 of 10</b>CAPA closure gates blocked</div><div><b>221</b>automated software tests passed</div></div>
+<p>Two limits matter most. The project owner has not yet confirmed any of the 70 public claims by personal reading. No physical device exists, so every verification and validation activity is a plan.</p>
+<h3>Contents</h3>
+<p>1 Problem and objectives · 2 Device and regulatory basis · 3 Evidence method · 4 Architecture · 5 Risk management · 6 FMEA · 7 Design controls and traceability · 8 Post-market surveillance · 9 CAPA · 10 Software testing · 11 Limitations · 12 Next steps and sources</p>
+
+<div class="page"></div><h2 style="margin-top:0">1 Problem and objectives</h2>
+<p>A medical device file is only useful if its parts agree. A risk level that no longer matches the complaints, or a CAPA closed without evidence, can look correct on paper. This project asks: can the software itself detect a broken link and refuse an unsupported conclusion?</p>
+<p>The objectives were to:</p>
+<ol><li>collect the main US, EU and Indian requirements for a peripheral IV catheter, with a source and a status for each statement;</li><li>build a risk file and FMEA whose levels follow written rules;</li><li>trace each user need to inputs, outputs, controls, verification and validation;</li><li>feed post-market signals back into the risk file and into a CAPA;</li><li>keep public evidence, simulated records and assumptions visibly apart;</li><li>show by testing that the software rules work.</li></ol>
+<p>Real product data, real complaints, device testing, submissions and software validation were outside the scope.</p>
+<h2>2 Device and regulatory basis</h2>
+<p>RI360-PIVC is a sterile, single-use, 22 G × 25 mm over-the-needle catheter with a passive needle-tip shield. It is meant for adults who need peripheral intravenous therapy for less than 30 days. Central venous use, power injection, neonatal use and drug storage are excluded, because each would change the risks or the class.</p>
+<table><tr><th>Market</th><th>Project conclusion</th><th>Main basis</th><th>Claims</th></tr>
+<tr><td>United States</td><td>Class II, 510(k)</td><td>21 CFR 880.5200, product code FOZ</td><td>US-01, US-02</td></tr>
+<tr><td>European Union</td><td>Class IIa</td><td>Regulation (EU) 2017/745, Annex VIII, Rule 7</td><td>EU-03, EU-06, EU-07</td></tr>
+<tr><td>India</td><td>Class B</td><td>Medical Devices Rules 2017, First Schedule; CDSCO class list, entry 247</td><td>IN-01, IN-05</td></tr></table>
+<p>The EU result needed the most care. Rule 7 moves devices intended to administer medicines to Class IIb. MDCG 2021-24 separates administering from channelling, and lists infusion cannulae in Class IIa. That guidance is not legally binding and does not name a peripheral IV catheter. The app shows this as a remaining uncertainty. A real manufacturer would agree the class with its notified body.</p>
+<p>The US quality rules changed during 2026. The Quality Management System Regulation took effect on 2 February 2026 and incorporates ISO 13485:2016 by reference (US-07). The project therefore maps its records to the new 21 CFR Part 820 and not to the former Quality System Regulation.</p>
+
+<h2>3 Evidence method</h2>
+<p>Every regulatory statement is a numbered claim with a section, link, date and legal status. Three checks are kept in separate columns, and none of them changes another.</p>
+<table><tr><th>Check</th><th>What it means</th><th class="n">Result</th></tr>
+<tr><td>Recorded status</td><td>How the source was read during the project</td><td class="n">48 at the source, 19 from an extract, 3 not confirmed</td></tr>
+<tr><td>AI-assisted check</td><td>A second reading of the official source by an AI tool</td><td class="n">69 of 70 supported, 1 partly</td></tr>
+<tr><td>Owner's confirmation</td><td>Personal reading by the project owner</td><td class="n">0 of 70</td></tr></table>
+<p>The three claims that are not confirmed are US-19, EU-17 and IN-15. A traceability rule reports an error if any project record relies on such a claim. Each table also carries one of three labels: <span class="tag pub">Public source</span> <span class="tag sim">Simulated</span> <span class="tag asm">Project assumption</span>. The labels appear on every page and in every exported row.</p>
+<figure style="width:82%"><img src="../screenshots/02_evidence_claims.png"><figcaption>Figure 1. The evidence register shows the section, status, owner's confirmation and source link of each claim.</figcaption></figure>
+
+<h2>4 Architecture</h2>
+<p>The data are plain CSV files, so a reviewer can read them without the app. A manifest stores the SHA-256 hash of 98 controlled files. If one is changed, missing or unlisted, the build stops and the app shows no data. The loader fills 55 strict SQLite tables in one transaction. The database then holds the rules as constraints, 36 triggers and 6 views. The app opens it read-only.</p>
+<figure><img src="../diagrams/architecture.png"><figcaption>Figure 2. System architecture.</figcaption></figure>
+<p>This design has three benefits. The rules cannot be bypassed through the interface. The same input files always produce the same database. A change to a controlled file is visible, because it needs a new version, a change record and a new manifest.</p>
+
+<h2>5 Risk management</h2>
+<p>The structure follows the general steps of ISO 14971: identify hazards, estimate and evaluate risk, control it, and use production and post-production information. The standard's text was not read or reproduced, and the scales are the project's own.</p>
+<table><tr><th>Rule</th><th>Project definition</th></tr>
+<tr><td>Probability of harm</td><td>P1 (probability of the hazardous situation) minus a shift of 0, 1 or 2 for P2 (probability that harm follows), never below 1</td></tr>
+<tr><td>Risk level</td><td>Read from a 5 × 5 matrix. Severity is not multiplied by probability</td></tr>
+<tr><td>Control credit</td><td>At most 3 steps in total. Information for safety earns no credit. Controls never lower severity</td></tr>
+<tr><td>High priority</td><td>Unacceptable, or severity 4 or 5 with a level of "reduce further"</td></tr>
+<tr><td>Field signal</td><td>A questioned control loses its credit in every risk that uses it</td></tr></table>
+<p>The levels move as expected. The planned targets look better than the starting point, but the field signal takes part of that progress away.</p>
+<table><tr><th>Stage</th><th class="n">Acceptable</th><th class="n">Reduce further</th><th class="n">Unacceptable</th></tr><tr><td>Before controls</td><td class="n">1</td><td class="n">14</td><td class="n">1</td></tr><tr><td>Target, if every control works</td><td class="n">6</td><td class="n">10</td><td class="n">0</td></tr><tr><td>After the field signal</td><td class="n">3</td><td class="n">13</td><td class="n">0</td></tr></table>
+<p>The app never calls a target a residual risk, because no control has been shown to work. Ten targets still need a benefit-risk analysis, which has not been done. Python and SQL calculate every score separately, and all 16 results agree.</p>
+<figure style="width:88%"><img src="../screenshots/05_risk_matrix.png"><figcaption>Figure 3. Risk matrix and levels at each stage. Simulated scores.</figcaption></figure>
+
+<h2>6 FMEA</h2>
+<p>The FMEA has 14 failure modes: 6 high, 7 medium and 1 low action priority. Action priority says what to work on first. Risk level says whether a risk is acceptable. The two stay in separate columns.</p>
+<p>The risk priority number is shown for comparison only, without a threshold. One pair explains why. An under-processed sterilisation load (SIM-FMEA-011) scores 5 × 1 × 4 = 20 and has high priority. A separated catheter joint (SIM-FMEA-006) scores 5 × 2 × 3 = 30 and has medium priority. Severity is the same, but the first fault is harder to detect. A ranking by RPN would put them in the wrong order for this project's rule.</p>
+
+<h2>7 Design controls and traceability</h2>
+<p>The design file holds 8 user needs, 14 design inputs, 12 outputs, 16 risk controls, 14 verification activities and 7 validation activities. Every acceptance limit is still "to be defined", because no valid source for a number was available. Leaving the gap visible is more honest than inventing a value.</p>
+<p>Twelve rules look for broken links, for example an input without verification or a high-priority risk without a control. The baseline has no gaps. That result alone would prove little, so a test mode loads five planted errors into a separate copy. The rules find exactly those five.</p>
+<figure style="width:88%"><img src="../screenshots/09_traceability_thread.png"><figcaption>Figure 4. One risk followed from complaint to risk file update.</figcaption></figure>
+
+<h2>8 Post-market surveillance</h2>
+<h3>Public data</h3>
+<p>The openFDA snapshot was taken on 29 December 2026. It covers product code FOZ, which also includes catheters that are not peripheral IV catheters. FDA had received 50,439 reports in total and 23,200 from 2021 to 2025.</p>
+<table><tr><th>Year received</th><th class="n">2021</th><th class="n">2022</th><th class="n">2023</th><th class="n">2024</th><th class="n">2025</th></tr><tr><td>Reports</td><td class="n">4,674</td><td class="n">4,133</td><td class="n">4,430</td><td class="n">4,774</td><td class="n">5,189</td></tr></table>
+<p>The share of reports that name "Retraction Problem" rose from 5.9% in 2021 to 23.2% in 2025. This is not a failure rate. Reports are unverified, there is no count of devices used, and changes in coding or products could explain the rise. The project therefore declares no signal from these data.</p>
+<h3>Simulated complaints</h3>
+<p>Eight invented complaints test the internal process. The project's signal rule needs three complaints with the same problem code in 90 days, or one alleged injury. The shield group meets both. The app also stores reporting dates for three markets. Two pending decisions passed their 15-day dates before the CAPA opened. This weakness was found during review and is shown openly as issue I-23.</p>
+
+<h2>9 CAPA</h2>
+<figure><img src="../diagrams/lifecycle.png"><figcaption>Figure 5. The lifecycle and its feedback loops.</figcaption></figure>
+<p>The simulated case lists five possible causes. The leading one is that the shield drawing did not define the shield-to-needle interference as a critical characteristic. It stays "hypothetical", because the tests that could confirm it have not been performed.</p>
+<p>Closure needs ten gates. They cover complaint investigations, a confirmed root cause, completed actions with evidence, verification results, effectiveness checks, reporting decisions, an updated risk file, closed nonconformances and an independent approver. Eight are blocked. A CAPA cannot be created as closed, and a later change that would break a gate of a closed CAPA is also refused.</p>
+<figure style="width:74%"><img src="../screenshots/14_capa_closure_refused.png"><figcaption>Figure 6. The database refuses to close the CAPA, even when the button is bypassed.</figcaption></figure>
+
+<h2>10 Software testing</h2>
+<p>These tests check the software. They say nothing about the safety or performance of a physical device.</p>
+<table><tr><th>Test</th><th>What it shows</th><th class="n">Result</th></tr>
+<tr><td>Automated tests</td><td>Loader, rules, pages, export. They cover 48 acceptance cases, including records that must be rejected</td><td class="n">221 of 221 passed</td></tr>
+<tr><td>Deliberate faults</td><td>26 rules, checks or data values are damaged one at a time. The tests must fail each time</td><td class="n">26 of 26 noticed</td></tr>
+<tr><td>Browser checks</td><td>Navigation, filters, empty results, CAPA refusal and download in Chrome, with the network blocked</td><td class="n">47 of 47 passed</td></tr>
+<tr><td>Tampered file</td><td>One byte added to a data file. Four pages opened</td><td class="n">Data withheld on all 4</td></tr>
+<tr><td>Workbook</td><td>All formulas recalculated by a second engine. Cells compared with the CSV files</td><td class="n">174 formulas and 4,807 cells agree</td></tr></table>
+<p>The review also found real defects, which were corrected and recorded. Examples are rules that allowed later changes to a closed CAPA, a required field that accepted a blank value, and a failed download that left an empty folder. Each fix has a test.</p>
+
+<h2>11 Limitations</h2>
+<ul><li><b>Evidence.</b> The owner has confirmed 0 of 70 claims. Three claims rest on secondary sources. ISO standards were not read, so clause numbers are study pointers.</li>
+<li><b>Device.</b> No device, test, clinical evaluation or submission exists. No acceptance limit is defined.</li>
+<li><b>Risk scores.</b> The scales, credits, FMEA scores and signal rule are teaching assumptions without clinical or test data.</li>
+<li><b>Public data.</b> Adverse event reports cannot show how often a problem happens or what caused it. The project infers nothing about any real manufacturer's root cause or CAPA.</li>
+<li><b>Software.</b> There are no logins, electronic signatures or audit trail, and the software is not validated. A person who can edit the database file can get around its rules.</li>
+<li><b>Open issues.</b> 14 of 25 recorded issues are still open. The app lists them.</li>
+<li><b>Way of working.</b> Code, documents and the source check were produced with AI assistance under the owner's direction.</li></ul>
+
+<div class="page"></div><h2 style="margin-top:0">12 Next steps and sources</h2>
+<p>The most useful next step is the owner's own reading of the sources, starting with the tasks listed in the app. After that, acceptance limits could be proposed from standards that have been read in full, and reviewed by an experienced regulatory or quality professional.</p>
+<p>Main sources, all listed with links and sections in the app:</p>
+<ul><li>US: 21 CFR Parts 803, 806, 807, 820 and 880 (eCFR); FDA product classification, recall and openFDA databases; FDA guidance on sharps injury prevention features.</li>
+<li>EU: Regulation (EU) 2017/745 (EUR-Lex); MDCG 2021-24 on classification; the list of harmonised standards.</li>
+<li>India: Medical Devices Rules 2017; CDSCO class lists; Gazette of India.</li></ul>
+<h3>Claims that carry the most weight in this report</h3>
+<p>The owner's confirmation is still open for all of them.</p>
+<table><tr><th style="width:14mm">Claim</th><th>What it says, in the project's words</th><th style="width:36mm">Section</th><th style="width:30mm">Recorded status</th></tr>
+<tr><td>US-07</td><td>The device quality regulation is now the QMSR, effective 2 February 2026. It incorporates ISO 13485:2016 and ISO 9000:2015 Clause 3 by reference.</td><td>21 CFR 820.7; 820.10(a)</td><td>Read from an extract</td></tr>
+<tr><td>US-08</td><td>Class II manufacturers must meet ISO 13485 Clause 7.3 (design and development).</td><td>21 CFR 820.10(c)</td><td>Read at the source</td></tr>
+<tr><td>US-10</td><td>Complaint records need seven data elements: device name, date received, UDI/UPC or other ID, complainant contact, complaint details, correction or corrective action, and any reply.</td><td>21 CFR 820.35(a)(1)-(7)</td><td>Read at the source</td></tr>
+<tr><td>US-13</td><td>Manufacturers report deaths, serious injuries and qualifying malfunctions within 30 calendar days of becoming aware.</td><td>21 CFR 803.50(a)</td><td>Read at the source</td></tr>
+<tr><td>US-22</td><td>A malfunction is reportable if recurrence would be likely to cause or contribute to death or serious injury.</td><td>21 CFR 803.3, &#x27;MDR reportable event&#x27;</td><td>Read at the source</td></tr>
+<tr><td>EU-07</td><td>Administering medicines goes beyond channelling: it implies storage and/or control of volume and rate. The IIb examples are dialysis and CVVH catheters.</td><td>p. 38, Rule 7 table last row and Note 1</td><td>Read at the source</td></tr>
+<tr><td>EU-13</td><td>Serious incidents are reported no later than 15 days after awareness. Shorter limits apply to the most severe cases.</td><td>MDR Article 87(1)-(4)</td><td>Read at the source</td></tr>
+<tr><td>EU-22</td><td>Production and post-market information must be fed back into risk estimates, and controls amended if needed.</td><td>MDR Annex I, Section 3(e)-(f)</td><td>Read at the source</td></tr>
+<tr><td>IN-01</td><td>&#x27;Intravenous Cannula&#x27; is Class B, described as a passive device for infusing fluids, drugs or blood components.</td><td>Annexure-1(A), entry 247, PDF p. 30</td><td>Read at the source</td></tr>
+<tr><td>IN-11</td><td>Licence holders report suspected unexpected serious adverse events, and any action taken, within 15 days.</td><td>Rule 26(ii)</td><td>Read from an extract</td></tr>
+</table>
+</body></html>

@@ -1,0 +1,174 @@
+{
+  "data_class": "PUBLIC_EVIDENCE",
+  "source": "openFDA device API (MAUDE reports and device recalls)",
+  "limitations": [
+    "Counts are reports received, not patients, devices or failure rates. There is no usage denominator.",
+    "Reports are unverified, may be incomplete or duplicated, and do not establish that a device caused an event.",
+    "One report can carry several product problems, so problem counts must not be added together.",
+    "Product code FOZ also covers catheters that are not peripheral IV catheters.",
+    "Problem lists hold the 100 most frequent terms, the most openFDA returns without an API key.",
+    "FDA can add or change old records, so a later run can return different counts."
+  ],
+  "responses": [
+    {
+      "file": "all_years_date_received.json",
+      "query_url": "https://api.fda.gov/device/event.json?search=device.device_report_product_code:FOZ&count=date_received",
+      "retrieved_at_utc": "2026-12-29T12:37:13+00:00",
+      "source_last_updated": "2026-12-09",
+      "result_rows": 6543,
+      "sha256": "7054613ddecd036d1a5f56aa1508426602835107eda15db6785c8426a2bf2d1d",
+      "sha256_as_received": "7054613ddecd036d1a5f56aa1508426602835107eda15db6785c8426a2bf2d1d",
+      "contact_fields_blanked": 0
+    },
+    {
+      "file": "window_date_received.json",
+      "query_url": "https://api.fda.gov/device/event.json?search=device.device_report_product_code:FOZ+AND+date_received:%5B20210101+TO+20251231%5D&count=date_received",
+      "retrieved_at_utc": "2026-12-29T12:37:10+00:00",
+      "source_last_updated": "2026-12-09",
+      "result_rows": 1461,
+      "sha256": "899da6621390209b66903d258db5089d2956de3fa1707d1c02c71f2ea378eee7",
+      "sha256_as_received": "899da6621390209b66903d258db5089d2956de3fa1707d1c02c71f2ea378eee7",
+      "contact_fields_blanked": 0
+    },
+    {
+      "file": "window_event_type.json",
+      "query_url": "https://api.fda.gov/device/event.json?search=device.device_report_product_code:FOZ+AND+date_received:%5B20210101+TO+20251231%5D&count=event_type.exact",
+      "retrieved_at_utc": "2026-12-29T12:37:10+00:00",
+      "source_last_updated": "2026-12-09",
+      "result_rows": 6,
+      "sha256": "edb1b417dc3cdeb13b19a9d611b7db8918676cf0031b3c0bf7dd1a297ac21dc6",
+      "sha256_as_received": "edb1b417dc3cdeb13b19a9d611b7db8918676cf0031b3c0bf7dd1a297ac21dc6",
+      "contact_fields_blanked": 0
+    },
+    {
+      "file": "window_product_problems.json",
+      "query_url": "https://api.fda.gov/device/event.json?search=device.device_report_product_code:FOZ+AND+date_received:%5B20210101+TO+20251231%5D&count=product_problems.exact",
+      "retrieved_at_utc": "2026-12-29T12:37:10+00:00",
+      "source_last_updated": "2026-12-09",
+      "result_rows": 100,
+      "sha256": "ce4af9cb9ff651cdb0ef48ee6c660b42781dd0edbc0aeaad7910c16f8d73c07c",
+      "sha256_as_received": "ce4af9cb9ff651cdb0ef48ee6c660b42781dd0edbc0aeaad7910c16f8d73c07c",
+      "contact_fields_blanked": 0
+    },
+    {
+      "file": "2021_event_type.json",
+      "query_url": "https://api.fda.gov/device/event.json?search=device.device_report_product_code:FOZ+AND+date_received:%5B20210101+TO+20211231%5D&count=event_type.exact",
+      "retrieved_at_utc": "2026-12-29T12:37:11+00:00",
+      "source_last_updated": "2026-12-09",
+      "result_rows": 4,
+      "sha256": "3e74cab9a85813f7e6dde32e4aad5902d98d728a0574a7b01294b16e8e0611e4",
+      "sha256_as_received": "3e74cab9a85813f7e6dde32e4aad5902d98d728a0574a7b01294b16e8e0611e4",
+      "contact_fields_blanked": 0
+    },
+    {
+      "file": "2021_product_problems.json",
+      "query_url": "https://api.fda.gov/device/event.json?search=device.device_report_product_code:FOZ+AND+date_received:%5B20210101+TO+20211231%5D&count=product_problems.exact",
+      "retrieved_at_utc": "2026-12-29T12:37:11+00:00",
+      "source_last_updated": "2026-12-09",
+      "result_rows": 100,
+      "sha256": "9e35344b7dfe7b4b5ec6a9d098479e4574d8312f2c09a59c8006d78cf5cfe845",
+      "sha256_as_received": "9e35344b7dfe7b4b5ec6a9d098479e4574d8312f2c09a59c8006d78cf5cfe845",
+      "contact_fields_blanked": 0
+    },
+    {
+      "file": "2022_event_type.json",
+      "query_url": "https://api.fda.gov/device/event.json?search=device.device_report_product_code:FOZ+AND+date_received:%5B20220101+TO+20221231%5D&count=event_type.exact",
+      "retrieved_at_utc": "2026-12-29T12:37:12+00:00",
+      "source_last_updated": "2026-12-09",
+      "result_rows": 5,
+      "sha256": "629ea02fcb14030c621edb70077f9d3f7600c278913b5ce3dc63696cdd3408d9",
+      "sha256_as_received": "629ea02fcb14030c621edb70077f9d3f7600c278913b5ce3dc63696cdd3408d9",
+      "contact_fields_blanked": 0
+    },
+    {
+      "file": "2022_product_problems.json",
+      "query_url": "https://api.fda.gov/device/event.json?search=device.device_report_product_code:FOZ+AND+date_received:%5B20220101+TO+20221231%5D&count=product_problems.exact",
+      "retrieved_at_utc": "2026-12-29T12:37:12+00:00",
+      "source_last_updated": "2026-12-09",
+      "result_rows": 100,
+      "sha256": "24f837ff51f8941421ea14965765916d71e571b25ff2fe09c89bfb35f8d79eb5",
+      "sha256_as_received": "24f837ff51f8941421ea14965765916d71e571b25ff2fe09c89bfb35f8d79eb5",
+      "contact_fields_blanked": 0
+    },
+    {
+      "file": "2023_event_type.json",
+      "query_url": "https://api.fda.gov/device/event.json?search=device.device_report_product_code:FOZ+AND+date_received:%5B20230101+TO+20231231%5D&count=event_type.exact",
+      "retrieved_at_utc": "2026-12-29T12:37:12+00:00",
+      "source_last_updated": "2026-12-09",
+      "result_rows": 5,
+      "sha256": "7a7ec0549b9a01b9565d44296a01fc1d854e299c81deeb03d65de9e959ffb642",
+      "sha256_as_received": "7a7ec0549b9a01b9565d44296a01fc1d854e299c81deeb03d65de9e959ffb642",
+      "contact_fields_blanked": 0
+    },
+    {
+      "file": "2023_product_problems.json",
+      "query_url": "https://api.fda.gov/device/event.json?search=device.device_report_product_code:FOZ+AND+date_received:%5B20230101+TO+20231231%5D&count=product_problems.exact",
+      "retrieved_at_utc": "2026-12-29T12:37:13+00:00",
+      "source_last_updated": "2026-12-09",
+      "result_rows": 100,
+      "sha256": "171045a73a2eae0cfadc5f57488af87b9beac45c73f66911ba8bf5a8ae8446ec",
+      "sha256_as_received": "171045a73a2eae0cfadc5f57488af87b9beac45c73f66911ba8bf5a8ae8446ec",
+      "contact_fields_blanked": 0
+    },
+    {
+      "file": "2024_event_type.json",
+      "query_url": "https://api.fda.gov/device/event.json?search=device.device_report_product_code:FOZ+AND+date_received:%5B20240101+TO+20241231%5D&count=event_type.exact",
+      "retrieved_at_utc": "2026-12-29T12:37:13+00:00",
+      "source_last_updated": "2026-12-09",
+      "result_rows": 4,
+      "sha256": "4d886642dbc4c5bf282e4584a5852911bad4209ec7f74664817ec78261eae450",
+      "sha256_as_received": "4d886642dbc4c5bf282e4584a5852911bad4209ec7f74664817ec78261eae450",
+      "contact_fields_blanked": 0
+    },
+    {
+      "file": "2024_product_problems.json",
+      "query_url": "https://api.fda.gov/device/event.json?search=device.device_report_product_code:FOZ+AND+date_received:%5B20240101+TO+20241231%5D&count=product_problems.exact",
+      "retrieved_at_utc": "2026-12-29T12:37:13+00:00",
+      "source_last_updated": "2026-12-09",
+      "result_rows": 100,
+      "sha256": "4c75f3bf7a9b21629ba28df0a1ec9ff56bc4b271e3e050ed8844784393921589",
+      "sha256_as_received": "4c75f3bf7a9b21629ba28df0a1ec9ff56bc4b271e3e050ed8844784393921589",
+      "contact_fields_blanked": 0
+    },
+    {
+      "file": "2025_event_type.json",
+      "query_url": "https://api.fda.gov/device/event.json?search=device.device_report_product_code:FOZ+AND+date_received:%5B20250101+TO+20251231%5D&count=event_type.exact",
+      "retrieved_at_utc": "2026-12-29T12:37:14+00:00",
+      "source_last_updated": "2026-12-09",
+      "result_rows": 4,
+      "sha256": "a064905334c55bb06a74f1b515337bcb1455bb95e80ad5db1369520a6c5047bc",
+      "sha256_as_received": "a064905334c55bb06a74f1b515337bcb1455bb95e80ad5db1369520a6c5047bc",
+      "contact_fields_blanked": 0
+    },
+    {
+      "file": "2025_product_problems.json",
+      "query_url": "https://api.fda.gov/device/event.json?search=device.device_report_product_code:FOZ+AND+date_received:%5B20250101+TO+20251231%5D&count=product_problems.exact",
+      "retrieved_at_utc": "2026-12-29T12:37:15+00:00",
+      "source_last_updated": "2026-12-09",
+      "result_rows": 100,
+      "sha256": "2683f0d390cfaa6b9adc7d7eb3aa87a45fe78f48a19f19f60e5d7d93815d1f36",
+      "sha256_as_received": "2683f0d390cfaa6b9adc7d7eb3aa87a45fe78f48a19f19f60e5d7d93815d1f36",
+      "contact_fields_blanked": 0
+    },
+    {
+      "file": "recall_Z-0025-2024.json",
+      "query_url": "https://api.fda.gov/device/recall.json?search=product_res_number:%22Z-0025-2024%22",
+      "retrieved_at_utc": "2026-12-29T12:37:15+00:00",
+      "source_last_updated": "2026-12-25",
+      "result_rows": 1,
+      "sha256": "701d5a005dc5473e066e08b13a4969173801aa62dc16021cb162c3491d3c6478",
+      "sha256_as_received": "e820e60456ae1fd16a1354d700cc9a02c51514231ea01ef324526d0e31c91f5a",
+      "contact_fields_blanked": 1
+    },
+    {
+      "file": "recall_Z-0530-2027.json",
+      "query_url": "https://api.fda.gov/device/recall.json?search=product_res_number:%22Z-0530-2027%22",
+      "retrieved_at_utc": "2026-12-29T12:37:15+00:00",
+      "source_last_updated": "2026-12-25",
+      "result_rows": 1,
+      "sha256": "bdacf25bed1573b9a8aca92eb991c3ac02838a3d2c87bd403ba8759ee22fbf2d",
+      "sha256_as_received": "a2523a31ba383e55ff1b7d06736abaf24dae1937a28720b37a8f9aee2e795e63",
+      "contact_fields_blanked": 1
+    }
+  ]
+}

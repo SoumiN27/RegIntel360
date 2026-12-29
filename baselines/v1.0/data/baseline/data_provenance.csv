@@ -1,0 +1,6 @@
+data_class,meaning,examples,id_prefix,colour_in_app,mandatory_label,rules
+PUBLIC_EVIDENCE,"Real, from an official public source","CFR text, MDCG guidance, openFDA counts, FDA recalls","US-, EU-, IN-, PM-",Blue,"Public source: [link], checked [date]","Read-only. Needs URL, version and date"
+SIMULATED,Invented for teaching,"Complaints, risk scores, test records, CAPA",SIM-,Amber,SIMULATED - not real data,Banner on screen and on every export row
+PROJECT_ASSUMPTION,A design or scope choice you made,"Gauge, materials, EO sterilisation",DP-,Grey,Project assumption,Needs a one-line rationale
+DERIVED,Calculated from another class,"Share of reports, gap counts",DER-,Same as its input,Derived from [ids],Takes the weaker label if any input is simulated
+Join rule,Public and simulated data never share a table,"A link table stores public_id, simulated_id and reason",LNK-,,Illustrative link,"Link text says 'informed by', never 'caused by'"

@@ -1,0 +1,15 @@
+fmea_id,item,function,failure_mode,local_effect,cause,risk_id,control_id,severity,occurrence,detection,action_priority,rpn_reference,data_class
+SIM-FMEA-001,Shield,Cover needle tip,Does not engage,Tip stays exposed,Shield-to-needle interference not controlled,SIM-RSK-001,SIM-CTL-001,4,3,4,HIGH,48,SIMULATED
+SIM-FMEA-002,Shield,Cover needle tip,Engages late,Tip exposed for part of withdrawal,Spring force varies between parts,SIM-RSK-001,SIM-CTL-001,4,2,3,MEDIUM,24,SIMULATED
+SIM-FMEA-003,Shield lock,Hold the needle,Needle pulls through,Tip re-exposed after closure,Lock feature undersized at worst-case tolerance,SIM-RSK-003,SIM-CTL-002,4,3,4,HIGH,48,SIMULATED
+SIM-FMEA-004,Shield lock,Prevent reset,Lock can be reopened,Needle can be reused,Lock geometry allows release,SIM-RSK-014,SIM-CTL-002,5,2,3,MEDIUM,30,SIMULATED
+SIM-FMEA-005,Needle and catheter,Insert as one unit,Needle can re-enter the catheter,Catheter wall is cut,No feature or warning discourages reinsertion,SIM-RSK-005,SIM-CTL-003,5,2,4,HIGH,40,SIMULATED
+SIM-FMEA-006,Catheter-to-hub joint,Hold the tube,Joint separates,Tube detaches,Joining process drifts,SIM-RSK-006,SIM-CTL-007,5,2,3,MEDIUM,30,SIMULATED
+SIM-FMEA-007,Hub luer,Seal the line,Connection leaks,Fluid or blood escapes,Taper out of tolerance,SIM-RSK-007,SIM-CTL-008,3,3,2,MEDIUM,18,SIMULATED
+SIM-FMEA-008,Hub luer,Hold the line,Connection loosens,Air can enter,Thread form out of tolerance,SIM-RSK-013,SIM-CTL-008,5,2,3,MEDIUM,30,SIMULATED
+SIM-FMEA-009,Catheter tube,Carry fluid,Tube ruptures under high pressure,Fluid leaves the tube,Used outside intended pressure,SIM-RSK-016,SIM-CTL-016,4,2,4,HIGH,32,SIMULATED
+SIM-FMEA-010,Pouch,Keep device sterile,Seal opens,Sterility is lost,Seal process drifts,SIM-RSK-010,SIM-CTL-012,5,2,3,MEDIUM,30,SIMULATED
+SIM-FMEA-011,Sterilisation,Deliver a sterile device,Load is under-processed,Microbes survive,Load configuration not covered,SIM-RSK-010,SIM-CTL-013,5,1,4,HIGH,20,SIMULATED
+SIM-FMEA-012,Sterilisation,Limit residues,Residuals too high,Patient is exposed,Aeration too short,SIM-RSK-012,SIM-CTL-013,3,2,3,LOW,18,SIMULATED
+SIM-FMEA-013,Flash chamber,Contain blood,Blood leaks,User contacts blood,Vent or plug defect,SIM-RSK-004,SIM-CTL-006,3,3,2,MEDIUM,18,SIMULATED
+SIM-FMEA-014,Label,State limits,Exclusion not noticed,Device used for power injection,Warning not prominent,SIM-RSK-016,SIM-CTL-016,4,3,3,HIGH,36,SIMULATED

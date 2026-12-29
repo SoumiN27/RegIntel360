@@ -1,0 +1,13 @@
+rule_id,rule,severity,data_class
+T-01,User need has no design input,MAJOR,PROJECT_ASSUMPTION
+T-02,Design input has no design output,MAJOR,PROJECT_ASSUMPTION
+T-03,Design input has no verification activity,MAJOR,PROJECT_ASSUMPTION
+T-04,High-priority risk has no risk control,CRITICAL,PROJECT_ASSUMPTION
+T-05,Risk control has no verification activity,CRITICAL,PROJECT_ASSUMPTION
+T-06,User need has no validation activity,MAJOR,PROJECT_ASSUMPTION
+T-07,Complaint has no linked risk,MAJOR,PROJECT_ASSUMPTION
+T-08,CAPA has no risk-file revision,CRITICAL,PROJECT_ASSUMPTION
+T-09,Risk control has no design input,MAJOR,PROJECT_ASSUMPTION
+T-10,Fault-type risk has no FMEA line,MINOR,PROJECT_ASSUMPTION
+T-11,Record relies on a claim that is SECONDARY_ONLY or UNVERIFIED,CRITICAL,PROJECT_ASSUMPTION
+T-12,MVP quality process has no linked project record,MINOR,PROJECT_ASSUMPTION

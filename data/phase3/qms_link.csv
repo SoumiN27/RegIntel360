@@ -1,0 +1,19 @@
+process_id,table_name,record_note,data_class
+Q-02,evidence_item,Evidence status and provenance fields,PROJECT_ASSUMPTION
+Q-04,risk_scenario,Risk register,PROJECT_ASSUMPTION
+Q-05,verification_activity,Proposed V&V plan,PROJECT_ASSUMPTION
+Q-06,design_input,Design inputs,PROJECT_ASSUMPTION
+Q-07,design_output,Design output placeholders,PROJECT_ASSUMPTION
+Q-09,verification_activity,Proposed verification,PROJECT_ASSUMPTION
+Q-10,validation_activity,Proposed validation,PROJECT_ASSUMPTION
+Q-11,capa_action,Design change action SIM-ACT-003,PROJECT_ASSUMPTION
+Q-13,complaint,UDI field,PROJECT_ASSUMPTION
+Q-14,complaint,Lot field,PROJECT_ASSUMPTION
+Q-16,public_sim_link,Post-market signal,PROJECT_ASSUMPTION
+Q-17,complaint,Complaint record,PROJECT_ASSUMPTION
+Q-18,complaint,Reporting decision and due dates,PROJECT_ASSUMPTION
+Q-20,nonconformance,Nonconformance record,PROJECT_ASSUMPTION
+Q-21,capa_action,Field action assessment SIM-ACT-002,PROJECT_ASSUMPTION
+Q-22,openfda_by_year,Trend view,PROJECT_ASSUMPTION
+Q-23,capa,Corrective actions,PROJECT_ASSUMPTION
+Q-24,capa_action,Preventive action SIM-ACT-007,PROJECT_ASSUMPTION

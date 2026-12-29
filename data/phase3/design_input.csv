@@ -1,0 +1,15 @@
+di_id,requirement,std_id,criterion_source,criterion_status,data_class
+SIM-DI-001,Catheter and needle assembly is 22 G x 25 mm and enters the vein as one unit,S-04,ISO 10555-5 (check edition),TO_BE_DEFINED,SIMULATED
+SIM-DI-002,Shield engages on needle withdrawal with no separate user action,S-05,ISO 23908 method; limit set in protocol,TO_BE_DEFINED,SIMULATED
+SIM-DI-003,Engaged shield resists needle pull-through and cannot be reset by normal handling,S-05,ISO 23908 method; limit set in protocol,TO_BE_DEFINED,SIMULATED
+SIM-DI-004,Engaged shield fully covers the needle tip,S-05,ISO 23908 method; limit set in protocol,TO_BE_DEFINED,SIMULATED
+SIM-DI-005,Fluid path does not leak under intended gravity or pump infusion conditions,S-03,ISO 10555-1 (check edition),TO_BE_DEFINED,SIMULATED
+SIM-DI-006,Catheter-to-hub joint withstands expected pull forces,S-03,ISO 10555-1 (check edition),TO_BE_DEFINED,SIMULATED
+SIM-DI-007,Hub connector is compatible with intravascular luer lock connectors,S-06,ISO 80369-7 (edition unconfirmed),TO_BE_DEFINED,SIMULATED
+SIM-DI-008,Catheter resists kinking and has an atraumatic tip,S-04,Project protocol,TO_BE_DEFINED,SIMULATED
+SIM-DI-009,Patient-contact materials are supported by a biological evaluation,S-07,ISO 10993-1 (edition unconfirmed),TO_BE_DEFINED,SIMULATED
+SIM-DI-010,Device stays sterile in its package to the end of labelled shelf life,S-11,ISO 11607 (edition unconfirmed),TO_BE_DEFINED,SIMULATED
+SIM-DI-011,Sterilisation achieves sterility with residuals within justified limits,S-10,ISO 11135 and ISO 10993-7 (conditional on EO),TO_BE_DEFINED,SIMULATED
+SIM-DI-012,Blood stays inside the device until line connection when the IFU is followed,,Project protocol,TO_BE_DEFINED,SIMULATED
+SIM-DI-013,"Labels and IFU state intended use, exclusions, warnings and disposal steps",S-12,Regulatory label review,TO_BE_DEFINED,SIMULATED
+SIM-DI-014,Hub shape allows stable securement under a standard dressing,,Project protocol,TO_BE_DEFINED,SIMULATED

@@ -1,0 +1,12 @@
+row_id,aspect,us_fda,eu_mdr,india_cdsco,requirement_type,linked_claims,status
+CP-01,Class for RI360-PIVC,Class II,Class IIa,Class B,Classification outcome,US-01; EU-03; EU-06; EU-07; IN-01,Resolved (project conclusion)
+CP-02,Basis,21 CFR 880.5200; code FOZ,"MDR Annex VIII, Rule 7",First Schedule 1(x); class list entry 247,Law plus official lists,US-01; US-02; EU-03; IN-01; IN-05,Verified
+CP-03,Market route,510(k) substantial equivalence,"Conformity assessment with a notified body, then CE marking",Manufacturing licence (or import licence),Requirement,US-03; EU-09; IN-07; IN-08,Verified
+CP-04,Deciding body,FDA,Notified body certifies; manufacturer declares conformity,State authority (manufacture); Central authority (import),Requirement,US-04; EU-09; IN-07; IN-08,Verified
+CP-05,Core file,510(k) in eSTAR,"Technical documentation, Annexes II and III",Site master file and device master file,Requirement,US-05; US-06; EU-09; IN-09,Verified
+CP-06,Quality system,QMSR (21 CFR 820),MDR Article 10(9),Fifth Schedule,Requirement,US-07; EU-10; IN-10,Verified
+CP-07,Risk management,Through ISO 13485 as incorporated,MDR Article 10(2); Annex I Section 3,Fifth Schedule 7.1; device master file 6.0,Requirement,US-07; EU-11; IN-09; IN-10,Confirm ISO clause text
+CP-08,Needle-safety expectation,FDA sharps guidance (recommendation),"Annex I, 11.1(a) (requirement)",No device-specific provision identified yet,Mixed,US-17; EU-12,India open
+CP-09,Event reporting,30 calendar days; 5 work days in defined cases,Up to 15 days; shorter for the most severe cases,15 days for suspected unexpected serious adverse events,Requirement,US-13; US-14; EU-13; IN-11,Verified; EU shorter limits to be read
+CP-10,Field action,Report within 10 working days,Report field safety corrective actions,Withdraw at once and inform the authority,Requirement,US-15; EU-13; IN-12,Verified
+CP-11,Correct wording,'510(k) cleared','CE marked','Licensed',Project convention,US-04,Never applied to RI360-PIVC

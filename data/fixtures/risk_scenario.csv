@@ -1,0 +1,2 @@
+risk_id,title,hazard,use_condition,sequence_of_events,hazardous_situation,harm,affected_person,severity,p1_initial,p2_class,probability_initial,level_initial,priority,p1_target,probability_target,level_target,residual_status,benefit_risk_status,data_class
+SIM-TST-RSK-903,TEST FIXTURE: high-priority risk with no control,Fixture,NORMAL_USE,Fixture,Fixture,Fixture,Fixture,5,3,MEDIUM,2,REDUCE_FURTHER,HIGH,3,2,REDUCE_FURTHER,TARGET_NOT_DEMONSTRATED,REQUIRED_NOT_PERFORMED,SIMULATED

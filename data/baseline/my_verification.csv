@@ -1,0 +1,11 @@
+order,read_this,where,confirm_that,minutes,blocks_next_phase,done,my_notes
+1,"MDCG 2021-24 Rev.1, pp. 37-38",https://health.ec.europa.eu/document/download/cbb19821-a517-4e13-bf87-fdc6ddd1782e_en,"Infusion cannulae sit in the IIa row, and Note 1 separates channelling from administering",10,Yes,No,
+2,"MDR Annex VIII: 1.2, 2.2, 2.6, 3.5 and Rule 7",https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,The definitions match the EU_Class_Decision sheet in the consolidated text,15,Yes,No,
+3,21 CFR 880.5200,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-880/subpart-F/section-880.5200,The intended use on Device_Profile fits the identification,5,Yes,No,
+4,"CDSCO list of 1 November 2017, PDF pp. 7 and 30",https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/medical-device/Classificationg1.pdf,Entries 59 and 247 are Class B,5,Yes,No,
+5,Device_Profile sheet,This workbook,You agree with every frozen value and exclusion,10,Yes,No,
+6,Both recall records,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=222729,You can state the facts without inferring BD's root cause. The other record is linked on Signal_Case,10,Yes,No,
+7,21 CFR 820.10 and 820.35,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-820,You can explain what the QMSR adds to ISO 13485,15,No,No,
+8,"ISO 13485:2016, clauses 7.3, 8.2, 8.3, 8.5",https://ibr.ansi.org/,Clause numbers on QMS_Map are right. Read online; copy nothing,25,No,No,
+9,"India Rules: First Schedule 1(x), Rules 20 and 26","https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/m_device/mdr,%202017%20(1).pdf","Class C exception, forms MD-3 and MD-5, and the 15-day limit",15,No,No,
+10,"CDSCO gazette list, 2022-2026",https://cdsco.gov.in/opencms/opencms/en/Notifications/Gazette-Notifications/,Whether G.S.R. 743(E) and 744(E) are final and affect Class B,15,No,No,

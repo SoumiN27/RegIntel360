@@ -1,0 +1,4 @@
+ncr_id,date_opened,source,do_id,description,disposition,status,data_class
+SIM-NCR-001,2026-05-20,COMPLAINT_INVESTIGATION,SIM-DO-002,Shield drawing does not identify the shield-to-needle interference as a critical characteristic or give it a tolerance.,CORRECT_DOCUMENT,OPEN,SIMULATED
+SIM-NCR-002,2026-05-21,STOCK_CHECK,SIM-DO-002,Scenario input: remaining stock of SIM-LOT-A01 is placed on hold because its shield condition is unknown.,QUARANTINE,OPEN,SIMULATED
+SIM-NCR-003,2026-05-06,COMPLAINT_INVESTIGATION,SIM-DO-007,"Scenario input: open pouch seal on SIM-LOT-A03. Single record, handled by correction; no CAPA trigger met.",SCRAP,CLOSED,SIMULATED

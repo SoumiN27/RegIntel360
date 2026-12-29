@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 930" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">Regulatory and quality lifecycle</title><desc id="d">A fictional device moves from public requirements to classification, risk, design controls and planned testing. A field signal then moves through complaints and CAPA back into the risk file and the design.</desc><defs><marker id="a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f766e"/></marker><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="1600" height="930" fill="#fff"/>
+<text x="50" y="58" font-size="30" fill="#0f2438" font-weight="700" text-anchor="start">Regulatory and quality lifecycle</text>
+<text x="50" y="90" font-size="17" fill="#475569" font-weight="400" text-anchor="start">How the project connects each step for the fictional device RI360-PIVC. References name the public claim IDs shown in the app.</text>
+<text x="50" y="140" font-size="17" fill="#0f766e" font-weight="700" text-anchor="start">Before market</text>
+<rect x="50" y="160" width="272" height="196" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<circle cx="82" cy="190" r="15" fill="#0f766e"/>
+<text x="82" y="195.5" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="108" y="196" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">Requirements</text>
+<text x="68" y="222" font-size="15" fill="#475569" font-weight="400" text-anchor="start">70 public claims from the US,</text>
+<text x="68" y="242.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">EU and India, each with source,</text>
+<text x="68" y="262.8" font-size="15" fill="#475569" font-weight="400" text-anchor="start">section and status</text>
+<rect x="68" y="322" width="108.3" height="22" rx="4" fill="#e8f0fe"/>
+<text x="76" y="337.5" font-size="13" fill="#1d4ed8" font-weight="600" text-anchor="start">Public source</text>
+<path d="M327 258.0H352" fill="none" stroke="#0f766e" stroke-width="2.4"  marker-end="url(#a0)"/>
+<rect x="357" y="160" width="272" height="196" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<circle cx="389" cy="190" r="15" fill="#0f766e"/>
+<text x="389" y="195.5" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<text x="415" y="196" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">Classification</text>
+<text x="375" y="222" font-size="15" fill="#475569" font-weight="400" text-anchor="start">US Class II, EU Class IIa,</text>
+<text x="375" y="242.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">India Class B</text>
+<text x="375" y="266.8" font-size="15" fill="#475569" font-weight="400" text-anchor="start">US-01, EU-03, IN-01</text>
+<rect x="375" y="322" width="143.8" height="22" rx="4" fill="#f1f0ee"/>
+<text x="383" y="337.5" font-size="13" fill="#57534e" font-weight="600" text-anchor="start">Project assumption</text>
+<path d="M634 258.0H659" fill="none" stroke="#0f766e" stroke-width="2.4"  marker-end="url(#a0)"/>
+<rect x="664" y="160" width="272" height="196" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<circle cx="696" cy="190" r="15" fill="#0f766e"/>
+<text x="696" y="195.5" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<text x="722" y="196" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">Risk management</text>
+<text x="682" y="222" font-size="15" fill="#475569" font-weight="400" text-anchor="start">16 risks, 14 failure modes.</text>
+<text x="682" y="242.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">Control types follow the MDR</text>
+<text x="682" y="262.8" font-size="15" fill="#475569" font-weight="400" text-anchor="start">order: design, protection,</text>
+<text x="682" y="283.2" font-size="15" fill="#475569" font-weight="400" text-anchor="start">information</text>
+<text x="682" y="307.59999999999997" font-size="15" fill="#475569" font-weight="400" text-anchor="start">EU-22, EU-23</text>
+<rect x="682" y="322" width="79.9" height="22" rx="4" fill="#fff1e6"/>
+<text x="690" y="337.5" font-size="13" fill="#9a3412" font-weight="600" text-anchor="start">Simulated</text>
+<path d="M941 258.0H966" fill="none" stroke="#0f766e" stroke-width="2.4"  marker-end="url(#a0)"/>
+<rect x="971" y="160" width="272" height="196" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<circle cx="1003" cy="190" r="15" fill="#0f766e"/>
+<text x="1003" y="195.5" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<text x="1029" y="196" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">Design controls</text>
+<text x="989" y="222" font-size="15" fill="#475569" font-weight="400" text-anchor="start">8 needs, 14 inputs, 12 outputs.</text>
+<text x="989" y="242.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">Every limit is still to be</text>
+<text x="989" y="262.8" font-size="15" fill="#475569" font-weight="400" text-anchor="start">defined</text>
+<text x="989" y="287.2" font-size="15" fill="#475569" font-weight="400" text-anchor="start">US-08</text>
+<rect x="989" y="322" width="79.9" height="22" rx="4" fill="#fff1e6"/>
+<text x="997" y="337.5" font-size="13" fill="#9a3412" font-weight="600" text-anchor="start">Simulated</text>
+<path d="M1248 258.0H1273" fill="none" stroke="#0f766e" stroke-width="2.4"  marker-end="url(#a0)"/>
+<rect x="1278" y="160" width="272" height="196" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<circle cx="1310" cy="190" r="15" fill="#0f766e"/>
+<text x="1310" y="195.5" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">5</text>
+<text x="1336" y="196" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">Verification, validation</text>
+<text x="1296" y="222" font-size="15" fill="#475569" font-weight="400" text-anchor="start">14 and 7 activities, planned</text>
+<text x="1296" y="242.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">only. None has been performed</text>
+<rect x="1296" y="322" width="79.9" height="22" rx="4" fill="#fff1e6"/>
+<text x="1304" y="337.5" font-size="13" fill="#9a3412" font-weight="600" text-anchor="start">Simulated</text>
+<text x="50" y="558" font-size="17" fill="#0f766e" font-weight="700" text-anchor="start">After market (simulated scenario)</text>
+<rect x="1278" y="580" width="272" height="196" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<circle cx="1310" cy="610" r="15" fill="#0f766e"/>
+<text x="1310" y="615.5" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">6</text>
+<text x="1336" y="616" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">Complaints</text>
+<text x="1296" y="642" font-size="15" fill="#475569" font-weight="400" text-anchor="start">8 records with the data</text>
+<text x="1296" y="662.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">elements in 21 CFR 820.35(a)</text>
+<text x="1296" y="686.8" font-size="15" fill="#475569" font-weight="400" text-anchor="start">US-10</text>
+<rect x="1296" y="742" width="79.9" height="22" rx="4" fill="#fff1e6"/>
+<text x="1304" y="757.5" font-size="13" fill="#9a3412" font-weight="600" text-anchor="start">Simulated</text>
+<rect x="971" y="580" width="272" height="196" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<circle cx="1003" cy="610" r="15" fill="#0f766e"/>
+<text x="1003" y="615.5" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">7</text>
+<text x="1029" y="616" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">Signal and reporting</text>
+<text x="989" y="642" font-size="15" fill="#475569" font-weight="400" text-anchor="start">3 similar complaints in 90</text>
+<text x="989" y="662.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">days, or 1 alleged injury.</text>
+<text x="989" y="682.8" font-size="15" fill="#475569" font-weight="400" text-anchor="start">Dates tracked for three markets</text>
+<text x="989" y="707.1999999999999" font-size="15" fill="#475569" font-weight="400" text-anchor="start">US-13, EU-13, IN-11</text>
+<rect x="989" y="742" width="79.9" height="22" rx="4" fill="#fff1e6"/>
+<text x="997" y="757.5" font-size="13" fill="#9a3412" font-weight="600" text-anchor="start">Simulated</text>
+<rect x="664" y="580" width="272" height="196" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<circle cx="696" cy="610" r="15" fill="#0f766e"/>
+<text x="696" y="615.5" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">8</text>
+<text x="722" y="616" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">Investigation</text>
+<text x="682" y="642" font-size="15" fill="#475569" font-weight="400" text-anchor="start">5 possible causes. The leading</text>
+<text x="682" y="662.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">one stays hypothetical until</text>
+<text x="682" y="682.8" font-size="15" fill="#475569" font-weight="400" text-anchor="start">tests support it</text>
+<rect x="682" y="742" width="79.9" height="22" rx="4" fill="#fff1e6"/>
+<text x="690" y="757.5" font-size="13" fill="#9a3412" font-weight="600" text-anchor="start">Simulated</text>
+<rect x="357" y="580" width="272" height="196" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<circle cx="389" cy="610" r="15" fill="#0f766e"/>
+<text x="389" y="615.5" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">9</text>
+<text x="415" y="616" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">CAPA</text>
+<text x="375" y="642" font-size="15" fill="#475569" font-weight="400" text-anchor="start">8 actions, 3 effectiveness</text>
+<text x="375" y="662.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">checks. 8 of 10 closure gates</text>
+<text x="375" y="682.8" font-size="15" fill="#475569" font-weight="400" text-anchor="start">are blocked</text>
+<rect x="375" y="742" width="79.9" height="22" rx="4" fill="#fff1e6"/>
+<text x="383" y="757.5" font-size="13" fill="#9a3412" font-weight="600" text-anchor="start">Simulated</text>
+<rect x="50" y="580" width="272" height="196" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<circle cx="82" cy="610" r="15" fill="#0f766e"/>
+<text x="82" y="615.5" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">10</text>
+<text x="108" y="616" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">Risk file update</text>
+<text x="68" y="642" font-size="15" fill="#475569" font-weight="400" text-anchor="start">5 risks lose the credit of the</text>
+<text x="68" y="662.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">questioned shield controls</text>
+<text x="68" y="682.8" font-size="15" fill="#475569" font-weight="400" text-anchor="start">until evidence is accepted</text>
+<text x="68" y="707.1999999999999" font-size="15" fill="#475569" font-weight="400" text-anchor="start">EU-22</text>
+<rect x="68" y="742" width="79.9" height="22" rx="4" fill="#fff1e6"/>
+<text x="76" y="757.5" font-size="13" fill="#9a3412" font-weight="600" text-anchor="start">Simulated</text>
+<path d="M1273 678.0H1248" fill="none" stroke="#0f766e" stroke-width="2.4"  marker-end="url(#a0)"/>
+<path d="M966 678.0H941" fill="none" stroke="#0f766e" stroke-width="2.4"  marker-end="url(#a0)"/>
+<path d="M659 678.0H634" fill="none" stroke="#0f766e" stroke-width="2.4"  marker-end="url(#a0)"/>
+<path d="M352 678.0H327" fill="none" stroke="#0f766e" stroke-width="2.4"  marker-end="url(#a0)"/>
+<path d="M1414 362V572" fill="none" stroke="#475569" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#a1)"/>
+<text x="1426" y="450" font-size="14" fill="#475569" font-weight="600" text-anchor="start">Use in the field</text>
+<text x="1426" y="470" font-size="14" fill="#475569" font-weight="400" text-anchor="start">(scenario only)</text>
+<path d="M186 532V440H800V364" fill="none" stroke="#0f766e" stroke-width="2.4"  marker-end="url(#a0)"/>
+<text x="310" y="428" font-size="14" fill="#0f766e" font-weight="600" text-anchor="middle">Risk levels are raised or restored</text>
+<path d="M493 572V490H1107V364" fill="none" stroke="#0f766e" stroke-width="2.4"  marker-end="url(#a0)"/>
+<text x="800" y="478" font-size="14" fill="#0f766e" font-weight="600" text-anchor="middle">Corrective actions change design outputs and tests</text>
+<text x="50" y="850" font-size="16" fill="#0f2438" font-weight="700" text-anchor="start">What the diagram does not claim</text>
+<text x="50" y="876" font-size="15" fill="#475569" font-weight="400" text-anchor="start">No device exists. No test, submission, approval or certification exists. A real manufacturer would run each step under an approved quality management system.</text></svg>

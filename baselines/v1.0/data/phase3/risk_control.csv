@@ -1,0 +1,17 @@
+control_id,description,control_type,status,data_class
+SIM-CTL-001,Passive shield engages automatically on needle withdrawal,PROTECTIVE_MEASURE,PROPOSED,SIMULATED
+SIM-CTL-002,Shield locks irreversibly and resists needle pull-through,PROTECTIVE_MEASURE,PROPOSED,SIMULATED
+SIM-CTL-003,"IFU warnings: do not re-sheathe, defeat the shield or reinsert the needle",INFORMATION_FOR_SAFETY,PROPOSED,SIMULATED
+SIM-CTL-004,IFU and label sharps-disposal instruction,INFORMATION_FOR_SAFETY,PROPOSED,SIMULATED
+SIM-CTL-005,IFU step: occlude the vein before needle removal,INFORMATION_FOR_SAFETY,PROPOSED,SIMULATED
+SIM-CTL-006,Flash chamber contains blood,INHERENT_DESIGN,PROPOSED,SIMULATED
+SIM-CTL-007,Catheter-to-hub joint designed to a defined tensile requirement,INHERENT_DESIGN,PROPOSED,SIMULATED
+SIM-CTL-008,Hub uses an intravascular luer locking connection,INHERENT_DESIGN,PROPOSED,SIMULATED
+SIM-CTL-009,Catheter material and tip geometry selected to limit vessel irritation,INHERENT_DESIGN,PROPOSED,SIMULATED
+SIM-CTL-010,Hub geometry supports stable securement under a dressing,INHERENT_DESIGN,PROPOSED,SIMULATED
+SIM-CTL-011,IFU instructions on site checks and dwell per facility policy,INFORMATION_FOR_SAFETY,PROPOSED,SIMULATED
+SIM-CTL-012,Sterile barrier packaging protects to end of labelled shelf life,PROTECTIVE_MEASURE,PROPOSED,SIMULATED
+SIM-CTL-013,Sterilisation process with controlled residuals,INHERENT_DESIGN,PROPOSED,SIMULATED
+SIM-CTL-014,IFU step: prime the line and secure the connection,INFORMATION_FOR_SAFETY,PROPOSED,SIMULATED
+SIM-CTL-015,Biologically evaluated material set,INHERENT_DESIGN,PROPOSED,SIMULATED
+SIM-CTL-016,"Label limits: single use, peripheral IV only, not for power injection",INFORMATION_FOR_SAFETY,PROPOSED,SIMULATED

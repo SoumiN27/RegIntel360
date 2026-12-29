@@ -1,0 +1,21 @@
+@page { size: A4; margin: 17mm 17mm 18mm; }
+* { box-sizing: border-box; }
+body { font: 10.2pt/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; color: #1e2b3a; margin: 0; }
+h1 { font-size: 27pt; line-height: 1.12; color: #0f2438; margin: 0 0 4mm; letter-spacing: -0.02em; }
+h2 { font-size: 16pt; color: #0f2438; margin: 8mm 0 2.5mm; break-after: avoid; letter-spacing: -0.01em; }
+h3 { font-size: 11.5pt; color: #0f766e; margin: 4.5mm 0 1mm; break-after: avoid; }
+p { margin: 0 0 2.6mm; } ul, ol { margin: 0 0 3mm; padding-left: 5mm; } li { margin-bottom: 1mm; }
+table { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 9pt; line-height: 1.4; break-inside: avoid; }
+th { text-align: left; background: #f4f7f9; color: #475569; font-weight: 600; } th, td { padding: 1.6mm 2.2mm; border-bottom: 0.3mm solid #d8e0e8; vertical-align: top; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+figure { margin: 3mm 0 4mm; break-inside: avoid; } figure img { width: 100%; display: block; border: 0.25mm solid #d8e0e8; border-radius: 1.5mm; }
+figcaption { font-size: 8.6pt; color: #475569; margin-top: 1.5mm; }
+.lead { font-size: 12pt; color: #475569; line-height: 1.45; }
+.note { background: #f4f7f9; border-radius: 1.5mm; padding: 3mm 4mm; font-size: 9.4pt; color: #334155; margin: 3mm 0; break-inside: avoid; }
+.note p:last-child { margin: 0; }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); border: 0.3mm solid #d8e0e8; border-radius: 1.5mm; margin: 4mm 0; }
+.facts div { padding: 3mm 3.5mm; font-size: 8.8pt; color: #475569; line-height: 1.35; } .facts div:not(:nth-child(4n+1)) { border-left: 0.3mm solid #d8e0e8; }
+.facts b { display: block; font-size: 17pt; color: #0f2438; line-height: 1.2; }
+.tag { display: inline-block; font-size: 8pt; font-weight: 600; padding: 0.3mm 1.6mm; border-radius: 0.8mm; }
+.pub { color: #1d4ed8; background: #e8f0fe; } .sim { color: #9a3412; background: #fff1e6; } .asm { color: #57534e; background: #f1f0ee; }
+.page { break-before: page; } a { color: #0b6b8a; text-decoration: none; }

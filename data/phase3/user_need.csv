@@ -1,0 +1,9 @@
+un_id,need,profile_field_id,data_class
+SIM-UN-001,Clinicians need to gain and keep short-term access to a peripheral vein,DP-04,SIMULATED
+SIM-UN-002,Users need protection from needlesticks during and after insertion,DP-08,SIMULATED
+SIM-UN-003,"Clinicians need a leak-free path for fluids, medicines and blood products",DP-04,SIMULATED
+SIM-UN-004,Patients need the catheter to stay in one piece during use and removal,DP-17,SIMULATED
+SIM-UN-005,Patients need a device that is sterile at the point of use,DP-11,SIMULATED
+SIM-UN-006,Patients need materials that are safe for blood and tissue contact,DP-10,SIMULATED
+SIM-UN-007,Users need minimal contact with the patient's blood,DP-06,SIMULATED
+SIM-UN-008,"Users need clear instructions, limits and warnings",DP-13,SIMULATED

@@ -1,0 +1,21 @@
+item_id,jurisdiction,item,basis,type,evidence_needed,simulated_status,linked_claims
+RC-01,US,"Device name, class, panel and product code","21 CFR 807.87(a), (c)",Requirement,Device profile and classification record,SIMULATED DRAFT PLANNED,US-05
+RC-02,US,Predicate selection and comparison,21 CFR 807.87(f); 807.100(b),Requirement,Comparison table from public 510(k) summaries,NOT STARTED,US-04; US-05
+RC-03,US,Proposed labels and instructions,21 CFR 807.87(e),Requirement,Simulated label and IFU outline,NOT STARTED,US-05
+RC-04,US,eSTAR template,FDA eSTAR Program,Requirement,Section mapping only; no form will be submitted,NOT STARTED,US-06
+RC-05,US,Sharps feature bench and simulated-use testing,FDA sharps guidance s.8-10,Recommendation,Protocol outline,NOT PERFORMED,US-17
+RC-06,US,Human factors content,FDA guidance published 2026-05-29,Recommendation,Use-related risk outline,NOT STARTED,US-06
+RC-07,EU,Classification rationale,MDR Annex VIII,Requirement,EU_Class_Decision sheet,SIMULATED DRAFT PLANNED,EU-03; EU-07
+RC-08,EU,General safety and performance requirements checklist,MDR Annex I,Requirement,"Selected requirements only, starting with 11.1",SIMULATED DRAFT PLANNED,EU-12
+RC-09,EU,Technical documentation outline,"MDR Annexes II, III",Requirement,Table of contents only,NOT STARTED,EU-09
+RC-10,EU,Post-market surveillance plan and PSUR outline,MDR Articles 83-86,Requirement,Signal method and trend rule,SIMULATED DRAFT PLANNED,EU-14
+RC-11,EU,Notified body assessment,MDR Article 52(6),Requirement,Cannot be simulated as complete,NOT PERFORMED,EU-09
+RC-12,India,Class confirmation,CDSCO list entry 247,Requirement,Classification record,SIMULATED DRAFT PLANNED,IN-01
+RC-13,India,Site master file,"Fourth Schedule, Appendix I",Requirement,Heading list only,NOT STARTED,IN-09
+RC-14,India,Device master file,"Fourth Schedule, Appendix II",Requirement,Mapped to app modules,NOT STARTED,IN-09
+RC-15,India,Notified body audit and MD-3 application,Rule 20,Requirement,Cannot be simulated as complete,NOT PERFORMED,IN-07
+RC-16,All,Risk management file,MDR Art. 10(2); ISO 14971,Requirement,Simulated risk file,SIMULATED DRAFT PLANNED,EU-11
+RC-17,All,Design controls and trace matrix,21 CFR 820.10(c),Requirement,Simulated trace matrix,SIMULATED DRAFT PLANNED,US-08
+RC-18,All,Biological evaluation,ISO 10993-1,Standard,Plan outline,NOT PERFORMED,
+RC-19,All,Sterilisation and packaging validation,ISO 11135; ISO 11607,Standard,Plan outline,NOT PERFORMED,
+RC-20,All,Clinical evidence,Not yet researched,Open,Regulatory basis to be added,NOT STARTED,

@@ -1,0 +1,25 @@
+process_id,process,iso_13485_2016_clause,us_qmsr_or_cfr,india_fifth_schedule,eu_mdr,app_module,clause_check,priority
+Q-01,Document control,4.2.4,820.10(a),Not checked,Art. 10(9),Evidence register versions,Confirm on ANSI portal,Later
+Q-02,Record control,4.2.5,820.35,Not checked,Art. 10(9),Audit fields on all records,Clause number cited in 820.35,MVP
+Q-03,Management review,5.6,820.10(a); FDA may inspect,5.6,Art. 10(9),Not built,Confirm on ANSI portal,Later
+Q-04,Risk management in product realisation,7.1,820.10(a),7.1,Art. 10(2); Annex I s.3,Risk file,Confirm on ANSI portal,MVP
+Q-05,Design planning,7.3.2,820.10(c),7.3.1,Art. 10(9),Design controls,7.3 cited in 820.10(c); confirm sub-clause,MVP
+Q-06,Design inputs,7.3.3,820.10(c),7.3.2,Annex I,Design controls,Confirm sub-clause,MVP
+Q-07,Design outputs,7.3.4,820.10(c),7.3.3,Art. 10(9),Design controls,Confirm sub-clause,MVP
+Q-08,Design review,7.3.5,820.10(c),7.3.4,Art. 10(9),Design controls,Confirm sub-clause,Later
+Q-09,Design verification,7.3.6,820.10(c),7.3.5,Art. 10(9),V&V trace matrix,Confirm sub-clause,MVP
+Q-10,Design validation,7.3.7,820.10(c),7.3.6,Art. 10(9),V&V trace matrix,Confirm sub-clause,MVP
+Q-11,Design changes,7.3.9,820.10(c),7.3.7,Art. 10(9),Change link from CAPA,Confirm sub-clause,MVP
+Q-12,Purchasing and suppliers,7.4,820.10(a); FDA may inspect supplier audits,Not checked,Art. 10(9),Not built,Confirm on ANSI portal,Later
+Q-13,Identification and UDI,7.5.8,820.10(b)(1); part 830,Rule 46 (UDI),Not checked,UDI field on complaints,Clause number cited in 820.10(b),MVP
+Q-14,Traceability,7.5.9.1,820.10(b)(2); part 821 if applicable,Not checked,Not checked,Lot field on complaints,Clause number cited in 820.10(b),MVP
+Q-15,Labelling and packaging control,7.5.1 (confirm),820.45,Rule 44,Not checked,Readiness checklist,Confirm on ANSI portal,Later
+Q-16,Feedback,8.2.1,820.10(a),8.2.1,Art. 83,Post-market signal,Confirm on ANSI portal,MVP
+Q-17,Complaint handling,8.2.2,820.35(a),7.2.3(c),Art. 83,Complaint record,Clause number cited in 820.35(a),MVP
+Q-18,Reporting to regulators,8.2.3,820.10(b)(3); part 803,Rule 26(ii),Art. 87,Reportability prompt,Clause number cited in 820.10(b),MVP
+Q-19,Internal audit,8.2.4,820.10(a); FDA may inspect,8.2.2,Art. 10(9),Not built,Confirm on ANSI portal,Later
+Q-20,Nonconforming product,8.3,820.10(a),8.3,Art. 10(9),Nonconformance record,Confirm on ANSI portal,MVP
+Q-21,Advisory notices,8.3.3,820.10(b)(4); part 806,8.5.1,Art. 87,Field action prompt,Clause number cited in 820.10(b),MVP
+Q-22,Analysis of data,8.4,820.10(a),8.4,Art. 88,Trend view,Confirm on ANSI portal,MVP
+Q-23,Corrective action,8.5.2,820.10(a),8.5.2,Art. 10(9),CAPA workflow,Confirm on ANSI portal,MVP
+Q-24,Preventive action,8.5.3,820.10(a),8.5.3,Art. 10(9),CAPA workflow,Confirm on ANSI portal,MVP

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">System architecture</title><desc id="d">Controlled files pass a hash check, load into a rule-enforcing SQLite database, and reach the user through a read-only Streamlit app and an Excel export.</desc><defs><marker id="a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f766e"/></marker><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="1600" height="900" fill="#fff"/>
+<text x="50" y="58" font-size="30" fill="#0f2438" font-weight="700" text-anchor="start">System architecture</text>
+<text x="50" y="90" font-size="17" fill="#475569" font-weight="400" text-anchor="start">One rule drives the design: nothing reaches the screen unless every controlled file matches its recorded hash.</text>
+<text x="50" y="140" font-size="17" fill="#0f766e" font-weight="700" text-anchor="start">1  Controlled baseline v1.1.0</text>
+<text x="450" y="140" font-size="17" fill="#0f766e" font-weight="700" text-anchor="start">2  Checks and loading</text>
+<text x="850" y="140" font-size="17" fill="#0f766e" font-weight="700" text-anchor="start">3  Rule-enforcing database</text>
+<text x="1250" y="140" font-size="17" fill="#0f766e" font-weight="700" text-anchor="start">4  Use</text>
+<rect x="50" y="160" width="300" height="118" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<text x="68" y="196" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">Data files</text>
+<text x="68" y="222" font-size="15" fill="#475569" font-weight="400" text-anchor="start">58 CSV files: public evidence,</text>
+<text x="68" y="242.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">simulated records, scales</text>
+<rect x="50" y="296" width="300" height="118" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<text x="68" y="332" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">openFDA snapshot</text>
+<text x="68" y="358" font-size="15" fill="#475569" font-weight="400" text-anchor="start">16 saved API responses (2026-12-29)</text>
+<rect x="68" y="380" width="108.3" height="22" rx="4" fill="#e8f0fe"/>
+<text x="76" y="395.5" font-size="13" fill="#1d4ed8" font-weight="600" text-anchor="start">Public source</text>
+<rect x="50" y="432" width="300" height="96" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<text x="68" y="468" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">Schema and rules</text>
+<text x="68" y="494" font-size="15" fill="#475569" font-weight="400" text-anchor="start">SQL files with constraints and</text>
+<text x="68" y="514.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">triggers</text>
+<rect x="50" y="546" width="300" height="96" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<text x="68" y="582" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">MANIFEST.sha256</text>
+<text x="68" y="608" font-size="15" fill="#475569" font-weight="400" text-anchor="start">SHA-256 hash of 98 controlled files</text>
+<rect x="450" y="160" width="300" height="118" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<text x="468" y="196" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">manifest.py</text>
+<text x="468" y="222" font-size="15" fill="#475569" font-weight="400" text-anchor="start">Stops the build if a file is</text>
+<text x="468" y="242.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">changed, missing or unlisted</text>
+<rect x="450" y="296" width="300" height="118" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<text x="468" y="332" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">database.py</text>
+<text x="468" y="358" font-size="15" fill="#475569" font-weight="400" text-anchor="start">Loads in a fixed order, in one</text>
+<text x="468" y="378.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">transaction, with foreign keys on</text>
+<rect x="450" y="432" width="300" height="96" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<text x="468" y="468" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">checks.py</text>
+<text x="468" y="494" font-size="15" fill="#475569" font-weight="400" text-anchor="start">Links, labels, sources, row counts,</text>
+<text x="468" y="514.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">data dictionary</text>
+<rect x="450" y="546" width="300" height="96" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<text x="468" y="582" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">risk_rules.py</text>
+<text x="468" y="608" font-size="15" fill="#475569" font-weight="400" text-anchor="start">Second, independent risk</text>
+<text x="468" y="628.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">calculation</text>
+<rect x="850" y="160" width="300" height="482" rx="10" fill="#0f2438" stroke="#0f2438"/>
+<text x="868" y="196" font-size="18" fill="#fff" font-weight="700" text-anchor="start">SQLite database</text>
+<text x="868" y="222" font-size="15" fill="#d5e0ea" font-weight="400" text-anchor="start">55 strict tables and 868 records</text>
+<text x="868" y="246.4" font-size="15" fill="#d5e0ea" font-weight="400" text-anchor="start">36 triggers. They refuse, for</text>
+<text x="868" y="266.8" font-size="15" fill="#d5e0ea" font-weight="400" text-anchor="start">example, to close a CAPA while a</text>
+<text x="868" y="287.2" font-size="15" fill="#d5e0ea" font-weight="400" text-anchor="start">gate is blocked, or to start its</text>
+<text x="868" y="307.59999999999997" font-size="15" fill="#d5e0ea" font-weight="400" text-anchor="start">effectiveness check while an action</text>
+<text x="868" y="327.99999999999994" font-size="15" fill="#d5e0ea" font-weight="400" text-anchor="start">is open</text>
+<text x="868" y="352.3999999999999" font-size="15" fill="#d5e0ea" font-weight="400" text-anchor="start">6 views. They calculate risk</text>
+<text x="868" y="372.7999999999999" font-size="15" fill="#d5e0ea" font-weight="400" text-anchor="start">levels, signals, traceability gaps</text>
+<text x="868" y="393.1999999999999" font-size="15" fill="#d5e0ea" font-weight="400" text-anchor="start">and CAPA gates</text>
+<text x="868" y="417.59999999999985" font-size="15" fill="#d5e0ea" font-weight="400" text-anchor="start">The app opens the file read-only</text>
+<text x="868" y="441.99999999999983" font-size="15" fill="#d5e0ea" font-weight="400" text-anchor="start">Gap-test mode builds a separate</text>
+<text x="868" y="462.3999999999998" font-size="15" fill="#d5e0ea" font-weight="400" text-anchor="start">copy in memory with five planted</text>
+<text x="868" y="482.7999999999998" font-size="15" fill="#d5e0ea" font-weight="400" text-anchor="start">errors</text>
+<rect x="1250" y="388" width="300" height="254" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<text x="1268" y="424" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">Streamlit app</text>
+<text x="1268" y="450" font-size="15" fill="#475569" font-weight="400" text-anchor="start">10 pages: Overview, Evidence,</text>
+<text x="1268" y="470.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">Classification, Risk, FMEA,</text>
+<text x="1268" y="490.79999999999995" font-size="15" fill="#475569" font-weight="400" text-anchor="start">Traceability, Post-market, CAPA,</text>
+<text x="1268" y="511.19999999999993" font-size="15" fill="#475569" font-weight="400" text-anchor="start">Readiness and QMS, Export</text>
+<text x="1268" y="535.5999999999999" font-size="15" fill="#475569" font-weight="400" text-anchor="start">Runs on localhost and works offline</text>
+<rect x="1250" y="274" width="300" height="96" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<text x="1268" y="310" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">Excel export</text>
+<text x="1268" y="336" font-size="15" fill="#475569" font-weight="400" text-anchor="start">Every row carries its data label</text>
+<rect x="1250" y="160" width="300" height="96" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<text x="1268" y="196" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">Command line</text>
+<text x="1268" y="222" font-size="15" fill="#475569" font-weight="400" text-anchor="start">Build report for the baseline</text>
+<path d="M358 401H442" fill="none" stroke="#0f766e" stroke-width="2.4"  marker-end="url(#a0)"/>
+<path d="M758 401H842" fill="none" stroke="#0f766e" stroke-width="2.4"  marker-end="url(#a0)"/>
+<path d="M1158 401H1242" fill="none" stroke="#0f766e" stroke-width="2.4"  marker-end="url(#a0)"/>
+<rect x="50" y="690" width="1100" height="150" rx="10" fill="none" stroke="#cbd5e1" stroke-dasharray="6 5"/>
+<text x="68" y="724" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">Software tests (not device tests)</text>
+<text x="68" y="756" font-size="16" fill="#0f766e" font-weight="700" text-anchor="start">221 automated tests</text>
+<text x="68" y="780" font-size="15" fill="#475569" font-weight="400" text-anchor="start">They cover 48 acceptance cases, including</text>
+<text x="68" y="800.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">records that must be rejected</text>
+<text x="430" y="756" font-size="16" fill="#0f766e" font-weight="700" text-anchor="start">26 deliberate faults</text>
+<text x="430" y="780" font-size="15" fill="#475569" font-weight="400" text-anchor="start">Each one is planted in a copy. The tests</text>
+<text x="430" y="800.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">must notice every one</text>
+<text x="792" y="756" font-size="16" fill="#0f766e" font-weight="700" text-anchor="start">Real browser checks</text>
+<text x="792" y="780" font-size="15" fill="#475569" font-weight="400" text-anchor="start">Navigation, filters, export, offline use</text>
+<text x="792" y="800.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">and a tampered file</text>
+<path d="M1000 684V650" fill="none" stroke="#475569" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#a1)"/>
+<rect x="1250" y="690" width="300" height="150" rx="10" fill="#f4f7f9" stroke="#cbd5e1"/>
+<text x="1268" y="726" font-size="18" fill="#0f2438" font-weight="700" text-anchor="start">Optional refresh</text>
+<text x="1268" y="752" font-size="15" fill="#475569" font-weight="400" text-anchor="start">New openFDA download on request.</text>
+<text x="1268" y="772.4" font-size="15" fill="#475569" font-weight="400" text-anchor="start">Saved as a local folder outside the</text>
+<text x="1268" y="792.8" font-size="15" fill="#475569" font-weight="400" text-anchor="start">baseline</text>
+<rect x="1268" y="806" width="108.3" height="22" rx="4" fill="#e8f0fe"/>
+<text x="1276" y="821.5" font-size="13" fill="#1d4ed8" font-weight="600" text-anchor="start">Public source</text>
+<path d="M1400 684V650" fill="none" stroke="#475569" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#a1)"/>
+<text x="50" y="878" font-size="14" fill="#475569" font-weight="400" text-anchor="start">Educational demonstrator for a fictional device. Not a validated quality system.</text></svg>

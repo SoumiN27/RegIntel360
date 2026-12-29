@@ -1,0 +1,6 @@
+probability,name,criterion,data_class
+1,Improbable,"Below 1 in 100,000 devices used",PROJECT_ASSUMPTION
+2,Remote,"1 in 100,000 up to 1 in 10,000",PROJECT_ASSUMPTION
+3,Occasional,"1 in 10,000 up to 1 in 1,000",PROJECT_ASSUMPTION
+4,Probable,"1 in 1,000 up to 1 in 100",PROJECT_ASSUMPTION
+5,Frequent,1 in 100 or more,PROJECT_ASSUMPTION

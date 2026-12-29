@@ -1,0 +1,13 @@
+do_id,title,status,data_class
+SIM-DO-001,Catheter and needle assembly drawing,PLACEHOLDER,SIMULATED
+SIM-DO-002,Shield component drawing,PLACEHOLDER,SIMULATED
+SIM-DO-003,Shield lock interface specification,PLACEHOLDER,SIMULATED
+SIM-DO-004,Hub drawing,PLACEHOLDER,SIMULATED
+SIM-DO-005,Catheter-to-hub joining specification,PLACEHOLDER,SIMULATED
+SIM-DO-006,Material specification,PLACEHOLDER,SIMULATED
+SIM-DO-007,Sterile barrier packaging specification,PLACEHOLDER,SIMULATED
+SIM-DO-008,Sterilisation specification,PLACEHOLDER,SIMULATED
+SIM-DO-009,Label artwork,PLACEHOLDER,SIMULATED
+SIM-DO-010,Instructions for use,PLACEHOLDER,SIMULATED
+SIM-DO-011,Flash chamber drawing,PLACEHOLDER,SIMULATED
+SIM-DO-012,Incoming inspection plan for shield critical characteristics,PROPOSED_BY_CAPA,SIMULATED

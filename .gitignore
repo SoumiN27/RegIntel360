@@ -1,0 +1,18 @@
+# Environments and generated files
+.venv/
+build/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+*.db
+local_snapshots/
+
+# Personal, local or secret
+.DS_Store
+.claude/
+.env
+.streamlit/secrets.toml
+portfolio/private/
+release/
+*.pem
+*.key

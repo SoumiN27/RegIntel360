@@ -1,0 +1,17 @@
+field,recall_a,recall_b,use_in_project
+Recall number,Z-0025-2024,Z-0530-2027,Show as PUBLIC_EVIDENCE with links
+Event ID,92970,99848,Reference key
+Product,"BD Cathena Safety IV Catheter with BD Multiguard Technology, REF 386862","BD Cathena Safety IV Catheter with BD Multiguard Technology, REF 386862",Name only in the public evidence view
+Lot,2238464,5335702,Different lots
+510(k),K220584,K251155,Reference key
+Firm initiated,2023-08-29,2026-09-02,Timeline
+FDA posted,2023-10-03,2026-11-23,Timeline
+Recall class,Class II,Class II,"Class II is a recall class, not the device class"
+Quantity,"98,000 units","200,000 units","Units in commerce, not failures"
+Reason (paraphrased),Shield may not properly engage; needle may pull through and leave a contaminated tip exposed,Shield may not properly engage; needle may pull through and leave a contaminated tip exposed,Seeds the hazard 'exposed contaminated needle'
+FDA-determined cause,Process change control,Process control,Shows why effectiveness checks matter
+Status on 2026-12-29,"Open, Classified","Open, Classified",Re-check before interviews
+Source,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=203044,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=222729,Both also confirmed in the openFDA recall endpoint
+Allowed inference,A similar failure description appears in two public recalls about three years apart,As left,Ask: how would my own CAPA detect recurrence?
+Not allowed,"Do not claim BD's CAPA failed, that the root causes were the same, or that injuries occurred",As left,These records do not support any of those statements
+Separation rule,"RI360-PIVC complaints, investigation and CAPA are invented. They must not copy BD's lots, counts, dates or causes",As left,All simulated records use the SIM- prefix

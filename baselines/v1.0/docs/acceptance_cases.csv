@@ -1,0 +1,36 @@
+case_id,test,expected_result
+AC-01,Baseline loads with foreign keys on,0 violations
+AC-02,Baseline traceability gaps,0 gaps
+AC-03,Baseline plus fixtures,Exactly the 5 rows in _expected_gaps.csv
+AC-04,"Every HIGH risk has a control, and each of its controls has verification",12 of 12
+AC-05,Risk register matches the independent SQL recalculation,16 of 16
+AC-06,Close SIM-CAPA-001 in the baseline,Rejected; status unchanged
+AC-07,Insert a CAPA that is already closed,Rejected
+AC-08,Close with every gate satisfied by TEST_FIXTURE values (test database only),Accepted
+AC-09,All gates satisfied except G-01,Closure rejected; only G-01 fails
+AC-10,All gates satisfied except G-02,Closure rejected; only G-02 fails
+AC-11,All gates satisfied except G-03,Closure rejected; only G-03 fails
+AC-12,All gates satisfied except G-04,Closure rejected; only G-04 fails
+AC-13,All gates satisfied except G-05,Closure rejected; only G-05 fails
+AC-14,All gates satisfied except G-06,Closure rejected; only G-06 fails
+AC-15,All gates satisfied except G-07,Closure rejected; only G-07 fails
+AC-16,All gates satisfied except G-08,Closure rejected; only G-08 fails
+AC-17,All gates satisfied except G-09,Closure rejected; only G-09 fails
+AC-18,All gates satisfied except G-10,Closure rejected; only G-10 fails
+AC-19,Mutation for T-02,"Exactly one gap, T-02"
+AC-20,Mutation for T-06,"Exactly one gap, T-06"
+AC-21,Mutation for T-08,"Exactly one gap, T-08"
+AC-22,Mutation for T-09,"Exactly one gap, T-09"
+AC-23,Mutation for T-10,"Exactly one gap, T-10"
+AC-24,Mutation for T-11,"Exactly one gap, T-11"
+AC-25,Mutation for T-12,"Exactly one gap, T-12"
+AC-26,Set a verification result to PASS,Rejected
+AC-27,Set a readiness item to COMPLETE,Rejected
+AC-28,Relabel a complaint as PUBLIC_EVIDENCE,Rejected
+AC-29,Set a public link relation to CAUSED_BY,Rejected
+AC-30,Link a control to a risk that does not exist,Rejected
+AC-31,Insert a complaint with a real-looking lot number,Rejected
+AC-32,Decide reportability with no rationale,Rejected
+AC-33,Phase 2 files compared with MANIFEST.sha256,15 of 15 identical
+AC-34,Evidence statuses after loading,"57 baseline claims unchanged (35 direct, 19 extract, 3 secondary) plus 13 addendum claims"
+AC-35,Signal rule SR-01,Only SHIELD_NOT_ENGAGED triggers

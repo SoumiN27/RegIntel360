@@ -1,0 +1,4 @@
+p2_class,shift,meaning,data_class
+HIGH,0,Harm usually follows the hazardous situation,PROJECT_ASSUMPTION
+MEDIUM,1,Harm follows in roughly 1 in 10 cases,PROJECT_ASSUMPTION
+LOW,2,Harm follows in roughly 1 in 100 cases or fewer,PROJECT_ASSUMPTION

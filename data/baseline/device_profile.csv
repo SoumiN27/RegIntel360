@@ -1,0 +1,19 @@
+field_id,field,frozen_value,basis_or_rationale,linked_claims,status
+DP-01,Project name,RI360-PIVC (fictional; not a commercial product),Neutral code name avoids implying a real brand,,FROZEN
+DP-02,Generic device type,"Sterile, single-use, over-the-needle peripheral intravenous catheter with a passive needle-tip shield",Generic type matching the approved scope,US-01; IN-01,FROZEN
+DP-03,Configuration,One size only: 22 G x 25 mm,One size keeps the trace matrix small. Design assumption,,FROZEN
+DP-04,Intended use,"To provide short-term access to a peripheral vein for administering fluids, medicines and blood products from a separate source",Aligned with 21 CFR 880.5200(a). 'From a separate source' records that the device channels only,US-01; EU-07,FROZEN
+DP-05,Indications,Adults who need peripheral intravenous therapy for less than 30 days. Actual dwell time follows clinical judgement and facility policy,Stays within the FDA and EU short-term definitions. Not a dwell-time performance claim,US-01; EU-01,FROZEN
+DP-06,Intended users,Healthcare professionals trained in venepuncture and IV cannulation,Defines the user group for use-related risks,,FROZEN
+DP-07,Use environment,"Hospitals, clinics and ambulatory care settings",Excludes home and lay use,,FROZEN
+DP-08,Operating principle,The needle and catheter enter the vein together; the catheter is advanced; the needle is withdrawn; the shield automatically covers the needle tip; the hub is connected to an infusion line,Shield is passive: no separate user activation step,EU-12,FROZEN
+DP-09,Main components,"Polyurethane catheter, hub with luer connector, stainless steel needle, flash chamber, passive tip shield, protective cover","Typical generic materials. Design assumption, not a specification",,FROZEN
+DP-10,Patient contact,"Catheter: circulating blood, tissue and skin for over 24 hours and up to 30 days. Needle: blood and tissue, brief contact",Confirm the category and endpoints in the current ISO 10993-1 edition,,FROZEN
+DP-11,Sterility,"Supplied sterile (ethylene oxide assumed), single-use, not for reprocessing",Design assumption. No sterilisation validation exists,,FROZEN
+DP-12,"Energy, software, drug content","None. No power source, software, drug, antimicrobial or biological material","Keeps drug-device, software and active-device rules out of scope",,FROZEN
+DP-13,Excluded: central use,"Not for central venous, PICC, midline, arterial or CNS use",Central use leads to Class III in the EU,EU-04; EU-08,FROZEN
+DP-14,Excluded: population and user,"Not for neonatal, paediatric or home use, or for lay users",Limits the simulated risk and usability scope,,FROZEN
+DP-15,Excluded: functions,"Not for power injection, haemodialysis, pressure monitoring or routine blood sampling",Each would add claims and testing. Dialysis catheters are IIb examples,EU-07,FROZEN
+DP-16,Excluded: delivery control,Does not store medicine or control its volume or rate,This exclusion supports EU Class IIa,EU-07,FROZEN
+DP-17,Essential performance (simulated design intent),Vein access; leak-free fluid path; catheter integrity; automatic and irreversible needle-tip shielding; sterile barrier,Drives design inputs in the next phase. No numerical limits set yet,EU-12,FROZEN
+DP-18,Regulatory status,"None. No submission, clearance, certificate or licence exists, and none is sought",Mandatory disclaimer in the app and all exports,,FROZEN

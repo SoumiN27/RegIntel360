@@ -1,0 +1,6 @@
+severity,name,criterion,data_class
+1,Negligible,Inconvenience or brief discomfort; no treatment,PROJECT_ASSUMPTION
+2,Minor,Temporary injury that resolves without professional intervention or with simple care,PROJECT_ASSUMPTION
+3,Serious,Injury or delay needing professional medical intervention,PROJECT_ASSUMPTION
+4,Critical,"Permanent impairment, or infection needing long-term treatment",PROJECT_ASSUMPTION
+5,Catastrophic,Life-threatening injury or death,PROJECT_ASSUMPTION

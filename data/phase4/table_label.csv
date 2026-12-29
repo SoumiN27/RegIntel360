@@ -1,0 +1,14 @@
+table_name,applied_label,reason,data_class
+class_pathway,PROJECT_ASSUMPTION,Project conclusions drawn from the linked public claims,PROJECT_ASSUMPTION
+claim_link,PROJECT_ASSUMPTION,Project judgement that a claim supports a record,PROJECT_ASSUMPTION
+comparator,PROJECT_ASSUMPTION,Provisional classes that are not fully checked,PROJECT_ASSUMPTION
+data_provenance,PROJECT_ASSUMPTION,Project definitions of the labels,PROJECT_ASSUMPTION
+device_profile,PROJECT_ASSUMPTION,Design choices for a fictional device,PROJECT_ASSUMPTION
+eu_class_decision,PROJECT_ASSUMPTION,Project reasoning from the linked public claims,PROJECT_ASSUMPTION
+issue,PROJECT_ASSUMPTION,Project issue log,PROJECT_ASSUMPTION
+openfda_method,PROJECT_ASSUMPTION,Project method for reading public data,PROJECT_ASSUMPTION
+public_sim_link,SIMULATED,"Joins public and simulated records, so it takes the weaker label",PROJECT_ASSUMPTION
+qms_process,PROJECT_ASSUMPTION,Project mapping; several clauses are still to be confirmed,PROJECT_ASSUMPTION
+readiness_item,SIMULATED,Simulated readiness status for a fictional device,PROJECT_ASSUMPTION
+standard,PROJECT_ASSUMPTION,Project view of which standards may apply,PROJECT_ASSUMPTION
+verification_task,PROJECT_ASSUMPTION,Reading tasks for the project owner,PROJECT_ASSUMPTION

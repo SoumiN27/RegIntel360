@@ -1,0 +1,71 @@
+claim_id,checked_by,date_checked,result,source_read,passage,note,data_class
+US-01,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-880/subpart-F/section-880.5200,21 CFR 880.5200(a)-(b),,PROJECT_ASSUMPTION
+US-02,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm?ID=FOZ,Product code FOZ,Page showed a later update date (2026-12-28) than the one recorded,PROJECT_ASSUMPTION
+US-03,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-807/subpart-E/section-807.81,21 CFR 807.81(a),,PROJECT_ASSUMPTION
+US-04,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-807/subpart-E/section-807.100,21 CFR 807.100(b),,PROJECT_ASSUMPTION
+US-05,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-807/subpart-E/section-807.87,21 CFR 807.87(a)-(f),,PROJECT_ASSUMPTION
+US-06,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.fda.gov/medical-devices/how-study-and-market-your-device/estar-program,Section A; update note of 2026-06-01,,PROJECT_ASSUMPTION
+US-07,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-820/subpart-A/section-820.7,21 CFR 820.7; 820.10(a),820.7 text and the FDA FAQ page both read; the FAQ gives the effective date,PROJECT_ASSUMPTION
+US-08,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-820/subpart-A/section-820.10,21 CFR 820.10(c),,PROJECT_ASSUMPTION
+US-09,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-820/subpart-A/section-820.10,21 CFR 820.10(b)(1)-(4),,PROJECT_ASSUMPTION
+US-10,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-820/subpart-B/section-820.35,21 CFR 820.35(a)(1)-(7),,PROJECT_ASSUMPTION
+US-11,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-820,21 CFR 820.45(a)-(c),,PROJECT_ASSUMPTION
+US-12,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.fda.gov/medical-devices/quality-management-system-regulation-qmsr/quality-management-system-regulation-frequently-asked-questions,QMSR FAQ page,,PROJECT_ASSUMPTION
+US-13,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-803/subpart-E/section-803.50,21 CFR 803.50(a),,PROJECT_ASSUMPTION
+US-14,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-803/subpart-E/section-803.53,21 CFR 803.53,,PROJECT_ASSUMPTION
+US-15,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-806/subpart-B/section-806.10,21 CFR 806.10(a)-(b),,PROJECT_ASSUMPTION
+US-16,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-801/subpart-A/section-801.20,21 CFR 801.20; 830.20,,PROJECT_ASSUMPTION
+US-17,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.fda.gov/regulatory-information/search-fda-guidance-documents/medical-devices-sharps-injury-prevention-features-guidance-industry-and-fda-staff,Sections 5-13,"Contents list and section headings read, not every section",PROJECT_ASSUMPTION
+US-18,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm?ID=FOZ,"FOZ page, Guidance Documents",The guidance is listed on the page; the guidance itself was not read,PROJECT_ASSUMPTION
+US-19,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.fda.gov/medical-devices/guidance-documents-medical-devices-and-radiation-emitting-products/withdrawn-or-expired-guidance,Row for Design Control Guidance for Medical Device Manufacturers,FDA lists the guidance as withdrawn on 2026-02-02. Claim status unchanged,PROJECT_ASSUMPTION
+EU-01,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,"MDR Annex VIII, 1.2","Read in the consolidated text, not the UK-hosted copy",PROJECT_ASSUMPTION
+EU-02,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,"MDR Annex VIII, 2.2(b)","Read in the consolidated text, not the UK-hosted copy",PROJECT_ASSUMPTION
+EU-03,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,"MDR Annex VIII, 5.3, Rule 7",,PROJECT_ASSUMPTION
+EU-04,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,"MDR Annex VIII, 2.6",,PROJECT_ASSUMPTION
+EU-05,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,"MDR Annex VIII, 3.5",,PROJECT_ASSUMPTION
+EU-06,AI_ASSISTED,2026-12-29,SUPPORTED,https://health.ec.europa.eu/document/download/cbb19821-a517-4e13-bf87-fdc6ddd1782e_en,"p. 37, Rule 7 table, row 1",,PROJECT_ASSUMPTION
+EU-07,AI_ASSISTED,2026-12-29,SUPPORTED,https://health.ec.europa.eu/document/download/cbb19821-a517-4e13-bf87-fdc6ddd1782e_en,"p. 38, Rule 7 table last row and Note 1",,PROJECT_ASSUMPTION
+EU-08,AI_ASSISTED,2026-12-29,SUPPORTED,https://health.ec.europa.eu/document/download/cbb19821-a517-4e13-bf87-fdc6ddd1782e_en,"p. 38, Rule 7 table",,PROJECT_ASSUMPTION
+EU-09,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,MDR Article 52(6),,PROJECT_ASSUMPTION
+EU-10,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,MDR Article 10(9),,PROJECT_ASSUMPTION
+EU-11,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,MDR Article 10(2),,PROJECT_ASSUMPTION
+EU-12,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,"MDR Annex I, 11.1(a)",,PROJECT_ASSUMPTION
+EU-13,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,MDR Article 87(1)-(4),,PROJECT_ASSUMPTION
+EU-14,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,MDR Article 86(1),,PROJECT_ASSUMPTION
+EU-15,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,MDR Article 88(1),,PROJECT_ASSUMPTION
+EU-16,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,"Amendment markers M9, M10",Marked amendments M9 and M10 read; Rule 7 carries neither mark,PROJECT_ASSUMPTION
+EU-17,AI_ASSISTED,2026-12-29,PARTLY_SUPPORTED,https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404(COD),"Key events, procedure 2025/0404(COD)",The proposal is still ongoing and Parliament took its decision on 2026-12-16. The Council page could not be opened. Claim status unchanged,PROJECT_ASSUMPTION
+EU-18,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021D1182-20261111,Annex,,PROJECT_ASSUMPTION
+EU-19,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02021D1182-20261111,Annex,,PROJECT_ASSUMPTION
+IN-01,AI_ASSISTED,2026-12-29,SUPPORTED,https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/medical-device/Classificationg1.pdf,"Annexure-1(A), entry 247, PDF p. 30",Text layer read,PROJECT_ASSUMPTION
+IN-02,AI_ASSISTED,2026-12-29,SUPPORTED,https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/medical-device/Classificationg1.pdf,"Annexure-1(A), entry 59, PDF p. 7",Text layer read,PROJECT_ASSUMPTION
+IN-03,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/final%20to%20be%20uploaded.pdf,"Notice, points 1-2",,PROJECT_ASSUMPTION
+IN-04,AI_ASSISTED,2026-12-29,SUPPORTED,https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/Notice%20Updated%20General%20Hospital%20classification%2016.3.2022.pdf,"Appendix A, PDF pp. 2-18",Searched the text layer for cannula and catheter; no such entry found,PROJECT_ASSUMPTION
+IN-05,AI_ASSISTED,2026-12-29,SUPPORTED,"https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/m_device/mdr,%202017%20(1).pdf","First Schedule, Part I, para 1(x), pp. 82-83",,PROJECT_ASSUMPTION
+IN-06,AI_ASSISTED,2026-12-29,SUPPORTED,"https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/m_device/mdr,%202017%20(1).pdf",Rule 4,,PROJECT_ASSUMPTION
+IN-07,AI_ASSISTED,2026-12-29,SUPPORTED,"https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/m_device/mdr,%202017%20(1).pdf","Rules 8, 20",,PROJECT_ASSUMPTION
+IN-08,AI_ASSISTED,2026-12-29,SUPPORTED,"https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/m_device/mdr,%202017%20(1).pdf","Rules 8, 34, 36",,PROJECT_ASSUMPTION
+IN-09,AI_ASSISTED,2026-12-29,SUPPORTED,"https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/m_device/mdr,%202017%20(1).pdf","Fourth Schedule, Part II(ii), pp. 100-110",,PROJECT_ASSUMPTION
+IN-10,AI_ASSISTED,2026-12-29,SUPPORTED,"https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/m_device/mdr,%202017%20(1).pdf","Fifth Schedule, pp. 133-159","Schedule heading and clause 8.2.2 read, not every clause",PROJECT_ASSUMPTION
+IN-11,AI_ASSISTED,2026-12-29,SUPPORTED,"https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/m_device/mdr,%202017%20(1).pdf",Rule 26(ii),,PROJECT_ASSUMPTION
+IN-12,AI_ASSISTED,2026-12-29,SUPPORTED,"https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/m_device/mdr,%202017%20(1).pdf","Rule 89, p. 75",Rule 89 begins on PDF page 74; the claim cites page 75,PROJECT_ASSUMPTION
+IN-13,AI_ASSISTED,2026-12-29,SUPPORTED,"https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/m_device/mdr,%202017%20(1).pdf",Rule 7,,PROJECT_ASSUMPTION
+IN-14,AI_ASSISTED,2026-12-29,SUPPORTED,https://cdsco.gov.in/opencms/opencms/en/Notifications/Gazette-Notifications/,"Gazette list, item 1",Listing seen; draft text not read,PROJECT_ASSUMPTION
+IN-15,AI_ASSISTED,2026-12-29,SUPPORTED,https://cdsco.gov.in/opencms/opencms/en/Notifications/Gazette-Notifications/,"G.S.R. 743(E) and 744(E), opened from the list",Both notifications read. They are final rules dated 2026-08-14. Claim status unchanged,PROJECT_ASSUMPTION
+PM-01,AI_ASSISTED,2026-12-29,SUPPORTED,https://open.fda.gov/apis/device/event/,Overview; About MAUDE data,,PROJECT_ASSUMPTION
+PM-02,AI_ASSISTED,2026-12-29,SUPPORTED,https://api.fda.gov/device/event.json,API queries on the openFDA_Baseline sheet,"Reproduced from the saved snapshot: 50,439 in total and 23,200 in 2021-2025",PROJECT_ASSUMPTION
+PM-03,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=203044,"Z-0025-2024, event 92970",,PROJECT_ASSUMPTION
+PM-04,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=222729,"Z-0530-2027, event 99848",,PROJECT_ASSUMPTION
+EU-20,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,"MDR Annex I, Section 2",,PROJECT_ASSUMPTION
+EU-21,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,"MDR Annex I, Section 3(c)",,PROJECT_ASSUMPTION
+EU-22,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,"MDR Annex I, Section 3(e)-(f)",,PROJECT_ASSUMPTION
+EU-23,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,"MDR Annex I, Section 4",,PROJECT_ASSUMPTION
+EU-24,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,"MDR Annex I, Section 5",,PROJECT_ASSUMPTION
+EU-25,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,"MDR Annex I, Section 8",,PROJECT_ASSUMPTION
+EU-26,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,MDR Article 87(4)-(5),,PROJECT_ASSUMPTION
+EU-27,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,MDR Article 86(1),,PROJECT_ASSUMPTION
+EU-28,AI_ASSISTED,2026-12-29,SUPPORTED,https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng,MDR Article 61(1),,PROJECT_ASSUMPTION
+US-20,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-807/subpart-E/section-807.87,"21 CFR 807.87(h), (i), (j), (l)",,PROJECT_ASSUMPTION
+US-21,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-803/subpart-A/section-803.3,"21 CFR 803.3, 'Serious injury'",,PROJECT_ASSUMPTION
+US-22,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-803/subpart-A/section-803.3,"21 CFR 803.3, 'MDR reportable event'",,PROJECT_ASSUMPTION
+US-23,AI_ASSISTED,2026-12-29,SUPPORTED,https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-803/subpart-B/section-803.20,21 CFR 803.20(c)(2),,PROJECT_ASSUMPTION

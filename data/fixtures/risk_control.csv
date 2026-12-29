@@ -1,0 +1,2 @@
+control_id,description,control_type,status,data_class
+SIM-TST-CTL-904,TEST FIXTURE: control with no verification,INHERENT_DESIGN,PROPOSED,SIMULATED

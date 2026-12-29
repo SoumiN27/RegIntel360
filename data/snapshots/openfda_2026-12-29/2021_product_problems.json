@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-12-09"
+  },
+  "results": [
+    {
+      "term": "Leak/Splash",
+      "count": 1786
+    },
+    {
+      "term": "Device Contamination with Chemical or Other Material",
+      "count": 607
+    },
+    {
+      "term": "Break",
+      "count": 549
+    },
+    {
+      "term": "Retraction Problem",
+      "count": 274
+    },
+    {
+      "term": "Adverse Event Without Identified Device or Use Problem",
+      "count": 219
+    },
+    {
+      "term": "Fluid/Blood Leak",
+      "count": 204
+    },
+    {
+      "term": "Deformation Due to Compressive Stress",
+      "count": 201
+    },
+    {
+      "term": "Material Separation",
+      "count": 142
+    },
+    {
+      "term": "Material Protrusion/Extrusion",
+      "count": 116
+    },
+    {
+      "term": "Material Deformation",
+      "count": 111
+    },
+    {
+      "term": "Packaging Problem",
+      "count": 78
+    },
+    {
+      "term": "Material Puncture/Hole",
+      "count": 70
+    },
+    {
+      "term": "Crack",
+      "count": 67
+    },
+    {
+      "term": "Difficult or Delayed Activation",
+      "count": 66
+    },
+    {
+      "term": "Detachment of Device or Device Component",
+      "count": 61
+    },
+    {
+      "term": "Unraveled Material",
+      "count": 58
+    },
+    {
+      "term": "Material Frayed",
+      "count": 48
+    },
+    {
+      "term": "Defective Component",
+      "count": 41
+    },
+    {
+      "term": "Material Split, Cut or Torn",
+      "count": 40
+    },
+    {
+      "term": "Device Markings/Labelling Problem",
+      "count": 39
+    },
+    {
+      "term": "Physical Resistance/Sticking",
+      "count": 38
+    },
+    {
+      "term": "Activation Problem",
+      "count": 37
+    },
+    {
+      "term": "Failure to Deliver",
+      "count": 36
+    },
+    {
+      "term": "Material Twisted/Bent",
+      "count": 32
+    },
+    {
+      "term": "Component Missing",
+      "count": 30
+    },
+    {
+      "term": "Obstruction of Flow",
+      "count": 29
+    },
+    {
+      "term": "Improper or Incorrect Procedure or Method",
+      "count": 27
+    },
+    {
+      "term": "Difficult to Remove",
+      "count": 26
+    },
+    {
+      "term": "Complete Blockage",
+      "count": 25
+    },
+    {
+      "term": "Infusion or Flow Problem",
+      "count": 25
+    },
+    {
+      "term": "Fracture",
+      "count": 22
+    },
+    {
+      "term": "Delivered as Unsterile Product",
+      "count": 21
+    },
+    {
+      "term": "Material Rupture",
+      "count": 20
+    },
+    {
+      "term": "Free or Unrestricted Flow",
+      "count": 19
+    },
+    {
+      "term": "Material Perforation",
+      "count": 18
+    },
+    {
+      "term": "Material Fragmentation",
+      "count": 16
+    },
+    {
+      "term": "Improper Flow or Infusion",
+      "count": 15
+    },
+    {
+      "term": "Difficult to Insert",
+      "count": 14
+    },
+    {
+      "term": "Entrapment of Device",
+      "count": 14
+    },
+    {
+      "term": "Fail-Safe Problem",
+      "count": 13
+    },
+    {
+      "term": "Defective Device",
+      "count": 12
+    },
+    {
+      "term": "Dull, Blunt",
+      "count": 12
+    },
+    {
+      "term": "Failure to Advance",
+      "count": 12
+    },
+    {
+      "term": "Tear, Rip or Hole in Device Packaging",
+      "count": 12
+    },
+    {
+      "term": "Loose or Intermittent Connection",
+      "count": 11
+    },
+    {
+      "term": "Material Integrity Problem",
+      "count": 11
+    },
+    {
+      "term": "Biocompatibility",
+      "count": 10
+    },
+    {
+      "term": "Device Dislodged or Dislocated",
+      "count": 10
+    },
+    {
+      "term": "Insufficient Device Problem Information",
+      "count": 10
+    },
+    {
+      "term": "Unsealed Device Packaging",
+      "count": 10
+    },
+    {
+      "term": "Difficult to Advance",
+      "count": 9
+    },
+    {
+      "term": "Difficult to Flush",
+      "count": 9
+    },
+    {
+      "term": "Illegible Information",
+      "count": 9
+    },
+    {
+      "term": "Output Problem",
+      "count": 9
+    },
+    {
+      "term": "Use of Device Problem",
+      "count": 9
+    },
+    {
+      "term": "Fitting Problem",
+      "count": 8
+    },
+    {
+      "term": "Gas/Air Leak",
+      "count": 8
+    },
+    {
+      "term": "Material Discolored",
+      "count": 8
+    },
+    {
+      "term": "No Display/Image",
+      "count": 7
+    },
+    {
+      "term": "Patient Device Interaction Problem",
+      "count": 7
+    },
+    {
+      "term": "Contamination",
+      "count": 6
+    },
+    {
+      "term": "Fail-Safe Did Not Operate",
+      "count": 6
+    },
+    {
+      "term": "Misassembled",
+      "count": 6
+    },
+    {
+      "term": "Missing Information",
+      "count": 6
+    },
+    {
+      "term": "Patient-Device Incompatibility",
+      "count": 6
+    },
+    {
+      "term": "Therapeutic or Diagnostic Output Failure",
+      "count": 6
+    },
+    {
+      "term": "Backflow",
+      "count": 5
+    },
+    {
+      "term": "Connection Problem",
+      "count": 5
+    },
+    {
+      "term": "Protective Measures Problem",
+      "count": 5
+    },
+    {
+      "term": "Restricted Flow rate",
+      "count": 5
+    },
+    {
+      "term": "Activation, Positioning or Separation Problem",
+      "count": 4
+    },
+    {
+      "term": "Device Handling Problem",
+      "count": 4
+    },
+    {
+      "term": "Failure to Infuse",
+      "count": 4
+    },
+    {
+      "term": "Material Too Soft/Flexible",
+      "count": 4
+    },
+    {
+      "term": "Mechanical Problem",
+      "count": 4
+    },
+    {
+      "term": "Misconnection",
+      "count": 4
+    },
+    {
+      "term": "Product Quality Problem",
+      "count": 4
+    },
+    {
+      "term": "Separation Failure",
+      "count": 4
+    },
+    {
+      "term": "Activation Failure",
+      "count": 3
+    },
+    {
+      "term": "Air/Gas in Device",
+      "count": 3
+    },
+    {
+      "term": "Blocked Connection",
+      "count": 3
+    },
+    {
+      "term": "Decrease in Suction",
+      "count": 3
+    },
+    {
+      "term": "Device Damaged Prior to Use",
+      "count": 3
+    },
+    {
+      "term": "Excess Flow or Over-Infusion",
+      "count": 3
+    },
+    {
+      "term": "Inaccurate Information",
+      "count": 3
+    },
+    {
+      "term": "Inflation Problem",
+      "count": 3
+    },
+    {
+      "term": "Mechanical Jam",
+      "count": 3
+    },
+    {
+      "term": "Migration or Expulsion of Device",
+      "count": 3
+    },
+    {
+      "term": "Partial Blockage",
+      "count": 3
+    },
+    {
+      "term": "Stretched",
+      "count": 3
+    },
+    {
+      "term": "Appropriate Device Problem Term/Code Not Available",
+      "count": 2
+    },
+    {
+      "term": "Collapse",
+      "count": 2
+    },
+    {
+      "term": "Compatibility Problem",
+      "count": 2
+    },
+    {
+      "term": "Device Alarm System",
+      "count": 2
+    },
+    {
+      "term": "Device Slipped",
+      "count": 2
+    },
+    {
+      "term": "Fungus in Device Environment",
+      "count": 2
+    },
+    {
+      "term": "Manufacturing, Packaging or Shipping Problem",
+      "count": 2
+    },
+    {
+      "term": "No Apparent Adverse Event",
+      "count": 2
+    },
+    {
+      "term": "Positioning Problem",
+      "count": 2
+    },
+    {
+      "term": "Suction Problem",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+step,topic,rule,reason_or_limit
+1,Endpoint,https://api.fda.gov/device/event.json,Source is MAUDE. Base URL sits in one config value in case FDA moves the data
+2,Primary filter,device.device_report_product_code:FOZ,FDA's product code. Also returns central line kits and other non-PIVC catheters
+3,Fixed window,date_received from 2021-01-01 to 2025-12-31,Five complete years. A fixed window makes results comparable
+4,Total query,https://api.fda.gov/device/event.json?search=device.device_report_product_code:FOZ+AND+date_received:[20210101+TO+20251231]&limit=1,Read meta.results.total
+5,Count queries,Add &count=event_type.exact or &count=product_problems.exact,"A report can carry several problem codes, so problem counts must not be summed"
+6,PIVC subset,Build an include/exclude list on brand and generic names; save the list and version it,FOZ top brands include Arrow central line sets. Report both 'all FOZ' and 'PIVC subset'
+7,Paging,"Use skip/limit up to 26,000 hits; use search_after beyond that","The window holds 23,200 reports, within the limit"
+8,Rate limits,"Without a key: 240 requests per minute, 1,000 per day. With a free key: 120,000 per day",Never commit an API key to GitHub
+9,Duplicates,Key on mdr_report_key; check report_number for follow-ups,The same event may be reported by more than one source
+10,Snapshot,"Save raw JSON, query URL, retrieval time (UTC), meta.last_updated, record count and SHA-256 hash",Lets anyone confirm the demo data. Old records can change later
+11,Reproducibility,Offline demo reads only the snapshot. A live refresh creates a new snapshot and never overwrites the old one,Interview demo works without internet
+12,Fields to keep,"mdr_report_key, report_number, date_received, event_type, product_problems, device.brand_name, device.generic_name, device.manufacturer_d_name, device.device_report_product_code, mdr_text",Do not store reporter address or contact fields
+13,Allowed outputs,"Report counts, share of reports, year-on-year change, narrative review examples",Always label 'reports received'
+14,Prohibited outputs,"Incidence, failure rate, brand ranking, causation",No usage denominator; reports are unverified and may be incomplete or biased
+15,Signal rule (simulated),Flag when a problem code's share of reports exceeds a threshold you set in advance,"Teaching rule, not a validated statistical method"
+16,Code mismatch,Check narratives before mapping a code to 'shield failure',"'Retraction Problem' may describe spring-retracting needles, a different mechanism from RI360-PIVC's shield"

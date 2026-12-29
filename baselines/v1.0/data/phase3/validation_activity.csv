@@ -1,0 +1,8 @@
+val_id,title,result_status,data_class
+SIM-VAL-001,Simulated clinical use of the shield by trained users,NOT_PERFORMED,SIMULATED
+SIM-VAL-002,Usability evaluation including foreseeable misuse tasks,NOT_PERFORMED,SIMULATED
+SIM-VAL-003,Simulated insertion and access assessment,NOT_PERFORMED,SIMULATED
+SIM-VAL-004,Simulated infusion set-up and removal assessment,NOT_PERFORMED,SIMULATED
+SIM-VAL-005,IFU comprehension assessment,NOT_PERFORMED,SIMULATED
+SIM-VAL-006,Blood exposure assessment in simulated use,NOT_PERFORMED,SIMULATED
+SIM-VAL-007,Clinical evaluation plan,NOT_PERFORMED,SIMULATED

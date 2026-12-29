@@ -1,0 +1,6 @@
+link_id,claim_id,risk_id,capa_id,relation,statement
+LNK-001,PM-03,SIM-RSK-001,,INFORMED_BY,Public recall describes a shield that may not engage
+LNK-002,PM-04,SIM-RSK-001,,INFORMED_BY,Public recall describes a shield that may not engage
+LNK-003,PM-03,SIM-RSK-003,,INFORMED_BY,Public recall describes a needle pulling through the shield
+LNK-004,PM-04,SIM-RSK-003,,INFORMED_BY,Public recall describes a needle pulling through the shield
+LNK-005,PM-04,,SIM-CAPA-001,INFORMED_BY,Theme for the CAPA exercise only

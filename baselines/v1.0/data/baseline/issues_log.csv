@@ -1,0 +1,13 @@
+issue_id,type,issue,effect,action,status
+I-01,Corrected,Phase 1 linked CDSCO's draft list of 29 June 2017,Wrong document status; the class was the same,Replaced with the notice of 1 November 2017,Closed
+I-02,Outdated,"MDCG 2021-24 of October 2021 is superseded by Rev.1, April 2026",Old page numbers may differ,Cite Rev.1 only,Closed
+I-03,Conflict,One automated reading said infusion cannulae were an exception to Class IIa,Would have reversed the conclusion,Page image inspected; the table shows Class IIa,Closed
+I-04,Conflict,"India's First Schedule sends medicine-administering devices to Class C, but the list puts IV cannula in Class B",Looks inconsistent,Follow CDSCO's published list; explain both,Closed
+I-05,Conflict,Sources disagree on whether MAUDE data has moved to AEMS,Data source could change,openFDA still names MAUDE and served data to 2026-12-09; keep the URL configurable,Monitor
+I-06,Inaccessible,The hosted copy of India's Rules shows no consolidation date,Later amendments may be missing,Check gazette notices (My_Verification item 10),Open
+I-07,Inaccessible,The June 2018 CDSCO revision would not open,Relies on a search extract,Retry in your own browser,Open
+I-08,Secondary only,Withdrawal of the 1997 FDA design control guidance,Cannot be shown as verified,Find the FDA or Federal Register notice,Open
+I-09,Secondary only,India's August 2026 amendments,Could affect labels for outsourced sterilisation,Find the gazette PDFs,Open
+I-10,Copyright,ISO texts were not read,Sub-clause numbers come from general knowledge unless marked as cited in the CFR,Confirm on the ANSI portal,Open
+I-11,Gap,FDA recognition checked only for standards on the FOZ page,Several editions unconfirmed,Search FDA's recognised standards database,Open
+I-12,Gap,Clinical evidence requirements not researched,Checklist item RC-20 has no basis yet,Research MDR Article 61 and FDA expectations,Open
