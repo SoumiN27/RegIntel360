@@ -2,7 +2,7 @@
 
 **A working regulatory and quality file for one fictional peripheral IV catheter.**
 
-An independent, AI-assisted biomedical engineering portfolio project by **Soumi Nath**, M.Tech Biomedical Science and Engineering, IIT Guwahati.
+An independent, LLM-assisted biomedical engineering portfolio project by **Soumi Nath**, M.Tech Biomedical Science and Engineering, IIT Guwahati.
 
 It connects public US, EU and Indian requirements to risk management, design controls, complaints and CAPA, and it refuses conclusions that the evidence does not support.
 
